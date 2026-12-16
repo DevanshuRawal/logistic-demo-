@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 import React, { useState, useEffect, useRef, useCallback, memo } from 'react';
 import {
   Truck,
@@ -284,7 +283,7 @@ const IndiaNetworkMapSVG = memo(function IndiaNetworkMapSVG({
     >
       <defs>
         <linearGradient id={gradId} x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#F97316" stopOpacity="0.24" />
+          <stop offset="0%" stopColor="#0EA5E9" stopOpacity="0.24" />
           <stop offset="50%" stopColor="#3B82F6" stopOpacity="0.18" />
           <stop offset="100%" stopColor="#10B981" stopOpacity="0.24" />
         </linearGradient>
@@ -304,13 +303,13 @@ const IndiaNetworkMapSVG = memo(function IndiaNetworkMapSVG({
       <path
         d="M 225 32 L 258 26 L 295 36 L 325 56 L 315 84 L 292 104 L 306 126 L 332 142 L 352 164 L 378 182 L 415 194 L 456 202 L 494 205 L 516 196 L 522 184 L 548 176 L 584 166 L 622 174 L 642 192 L 630 218 L 614 236 L 604 264 L 592 292 L 574 294 L 566 266 L 552 276 L 542 252 L 516 244 L 498 228 L 484 242 L 492 272 L 474 298 L 444 316 L 424 344 L 392 372 L 356 404 L 328 438 L 304 476 L 288 518 L 274 564 L 258 608 L 242 648 L 228 666 L 214 644 L 196 604 L 178 556 L 162 504 L 148 452 L 138 402 L 132 356 L 114 344 L 84 348 L 62 332 L 74 310 L 56 294 L 78 278 L 112 278 L 122 254 L 106 232 L 132 204 L 164 176 L 184 148 L 194 122 L 182 96 L 196 72 L 208 48 Z"
         fill={`url(#${gradId})`}
-        stroke="#F97316"
+        stroke="#0EA5E9"
         strokeWidth="2.5"
         strokeLinejoin="round"
       />
 
       {/* Islands */}
-      <g fill="#F97316" opacity="0.85">
+      <g fill="#0EA5E9" opacity="0.85">
         <circle cx="132" cy="592" r="3" />
         <circle cx="138" cy="612" r="2.5" />
         <circle cx="134" cy="630" r="3" />
@@ -321,7 +320,7 @@ const IndiaNetworkMapSVG = memo(function IndiaNetworkMapSVG({
       </g>
 
       {/* Highway Corridors */}
-      <g stroke="#F97316" strokeWidth="2" fill="none" opacity="0.9">
+      <g stroke="#0EA5E9" strokeWidth="2" fill="none" opacity="0.9">
         <path d="M 244 76 L 242 182 L 246 312 L 254 426 L 232 542 L 228 656" />
         <path d="M 242 182 L 172 248 L 138 386 L 214 536 L 266 544" />
         <path d="M 242 182 L 342 224 L 468 292 L 552 224" />
@@ -341,14 +340,14 @@ const IndiaNetworkMapSVG = memo(function IndiaNetworkMapSVG({
           Baddi / Himachal
         </text>
 
-        <circle cx="242" cy="182" r="6" fill="#F97316" stroke="#FFFFFF" strokeWidth="2" />
+        <circle cx="242" cy="182" r="6" fill="#0EA5E9" stroke="#FFFFFF" strokeWidth="2" />
         <text x="253" y="185" fill="currentColor">
           Delhi NCR
         </text>
 
         {variant === 'network' && (
           <>
-            <circle cx="172" cy="248" r="5" fill="#F97316" stroke="#FFFFFF" strokeWidth="1.5" />
+            <circle cx="172" cy="248" r="5" fill="#0EA5E9" stroke="#FFFFFF" strokeWidth="1.5" />
             <text x="118" y="244" fill="currentColor">
               Jaipur
             </text>
@@ -360,7 +359,7 @@ const IndiaNetworkMapSVG = memo(function IndiaNetworkMapSVG({
           Ahmedabad
         </text>
 
-        <circle cx="138" cy="386" r="6" fill="#F97316" stroke="#FFFFFF" strokeWidth="2" />
+        <circle cx="138" cy="386" r="6" fill="#0EA5E9" stroke="#FFFFFF" strokeWidth="2" />
         <text x="56" y="390" fill="currentColor">
           Mumbai / Pune
         </text>
@@ -370,21 +369,21 @@ const IndiaNetworkMapSVG = memo(function IndiaNetworkMapSVG({
           Indore
         </text>
 
-        <circle cx="282" cy="344" r="5" fill="#F97316" stroke="#FFFFFF" strokeWidth="1.5" />
+        <circle cx="282" cy="344" r="5" fill="#0EA5E9" stroke="#FFFFFF" strokeWidth="1.5" />
         <text x="291" y="348" fill="currentColor">
           Nagpur
         </text>
 
         {variant === 'network' && (
           <>
-            <circle cx="342" cy="224" r="5" fill="#F97316" stroke="#FFFFFF" strokeWidth="1.5" />
+            <circle cx="342" cy="224" r="5" fill="#0EA5E9" stroke="#FFFFFF" strokeWidth="1.5" />
             <text x="351" y="228" fill="currentColor">
               Lucknow
             </text>
           </>
         )}
 
-        <circle cx="468" cy="292" r="6" fill="#F97316" stroke="#FFFFFF" strokeWidth="2" />
+        <circle cx="468" cy="292" r="6" fill="#0EA5E9" stroke="#FFFFFF" strokeWidth="2" />
         <text x="415" y="282" fill="currentColor">
           Kolkata
         </text>
@@ -408,12 +407,12 @@ const IndiaNetworkMapSVG = memo(function IndiaNetworkMapSVG({
           </>
         )}
 
-        <circle cx="214" cy="536" r="6.5" fill="#F97316" stroke="#FFFFFF" strokeWidth="2" />
+        <circle cx="214" cy="536" r="6.5" fill="#0EA5E9" stroke="#FFFFFF" strokeWidth="2" />
         <text x="142" y="534" fill="currentColor">
           Bangalore
         </text>
 
-        <circle cx="266" cy="544" r="5.5" fill="#F97316" stroke="#FFFFFF" strokeWidth="1.5" />
+        <circle cx="266" cy="544" r="5.5" fill="#0EA5E9" stroke="#FFFFFF" strokeWidth="1.5" />
         <text x="275" y="548" fill="currentColor">
           Chennai
         </text>
@@ -635,7 +634,7 @@ export default function App() {
 
   return (
     <div
-      className={`${theme === 'dark' ? 'dark ' : ''}min-h-screen w-full max-w-full flex flex-col bg-[#F4F6F9] text-slate-900 dark:bg-[#070B14] dark:text-slate-100 antialiased selection:bg-orange-500 selection:text-white overflow-x-hidden transition-colors duration-200 pt-28`}
+      className={`${theme === 'dark' ? 'dark ' : ''}min-h-screen w-full max-w-full flex flex-col bg-[#F4F6F9] text-slate-900 dark:bg-[#070B14] dark:text-slate-100 antialiased selection:bg-sky-500 selection:text-white overflow-x-hidden transition-colors duration-200 pt-28`}
     >
       {/* ===================================================================== */}
       {/* 1. ENTERPRISE CORPORATE HEADER (TOP UTILITY BAR + CORPORATE BLUE BAR) */}
@@ -645,14 +644,14 @@ export default function App() {
         <div className="bg-slate-100 dark:bg-[#070B14] border-b border-slate-200 dark:border-slate-800 text-[#1D5B96] dark:text-slate-300">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-8 flex items-center justify-between text-[11px] sm:text-xs font-bold">
             <div className="flex items-center gap-2 truncate">
-              <MapPin className="w-3.5 h-3.5 text-orange-600 shrink-0" />
+              <MapPin className="w-3.5 h-3.5 text-sky-600 shrink-0" />
               <span className="truncate">
                 Bangalore, Karnataka — 560001 • All 28 States &amp; All Districts Road Access
               </span>
             </div>
             <a
               href="tel:+91XXXXXXXXXX"
-              className="inline-flex items-center gap-1.5 text-[#1D5B96] dark:text-orange-400 hover:underline shrink-0"
+              className="inline-flex items-center gap-1.5 text-[#1D5B96] dark:text-sky-400 hover:underline shrink-0"
             >
               <Phone className="w-3.5 h-3.5" />
               <span>+91 XXXXX XXXXX</span>
@@ -670,12 +669,12 @@ export default function App() {
                 onClick={() => navigateTo('home')}
                 className="flex items-center gap-3 bg-white dark:bg-[#11192E] px-3.5 sm:px-4 py-2.5 rounded-r-2xl rounded-l-lg shadow-sm text-left group focus:outline-none touch-manipulation"
               >
-                <div className="w-9 h-9 rounded-lg bg-[#1D5B96] dark:bg-orange-500 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                <div className="w-9 h-9 rounded-lg bg-[#1D5B96] dark:bg-sky-500 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
                   <Truck className="w-5 h-5 text-white" />
                 </div>
                 <div>
                   <span className="text-sm sm:text-lg font-extrabold tracking-tight text-[#1D5B96] dark:text-white block leading-none">
-                    SANKALP <span className="text-orange-600 dark:text-orange-500">FREIGHTWAYS</span>
+                    SANKALP <span className="text-sky-600 dark:text-sky-500">FREIGHTWAYS</span>
                   </span>
                   <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400 mt-1 block">
                     Pan-India Road Logistics
@@ -694,7 +693,7 @@ export default function App() {
                       onClick={() => navigateTo(pageId)}
                       className={
                         isActive
-                          ? 'h-full px-3 lg:px-3.5 inline-flex items-center text-xs font-extrabold uppercase tracking-wider text-white border-b-[3px] border-orange-400 transition-colors cursor-pointer touch-manipulation'
+                          ? 'h-full px-3 lg:px-3.5 inline-flex items-center text-xs font-extrabold uppercase tracking-wider text-white border-b-[3px] border-sky-400 transition-colors cursor-pointer touch-manipulation'
                           : 'h-full px-3 lg:px-3.5 inline-flex items-center text-xs font-bold uppercase tracking-wider text-white/85 hover:text-white border-b-[3px] border-transparent hover:border-white/50 transition-colors cursor-pointer touch-manipulation'
                       }
                     >
@@ -719,7 +718,7 @@ export default function App() {
                 <button
                   type="button"
                   onClick={() => navigateTo('contact', 'quote-form-card', null, true)}
-                  className="inline-flex items-center gap-2 bg-orange-500 hover:bg-orange-600 text-white font-bold text-xs sm:text-sm px-3.5 sm:px-5 py-2.5 rounded-lg shadow-sm transition-colors cursor-pointer touch-manipulation"
+                  className="inline-flex items-center gap-2 bg-sky-500 hover:bg-sky-600 text-white font-bold text-xs sm:text-sm px-3.5 sm:px-5 py-2.5 rounded-lg shadow-sm transition-colors cursor-pointer touch-manipulation"
                 >
                   <CalendarCheck className="w-4 h-4" />
                   <span className="hidden xs:inline sm:inline">Book a Fleet</span>
@@ -750,7 +749,7 @@ export default function App() {
                   onClick={() => navigateTo(pageId)}
                   className={
                     isActive
-                      ? 'w-full text-left block px-4 py-3 rounded-xl text-sm font-bold bg-[#1D5B96]/15 text-[#1D5B96] dark:text-orange-400 border border-[#1D5B96]/30 touch-manipulation'
+                      ? 'w-full text-left block px-4 py-3 rounded-xl text-sm font-bold bg-[#1D5B96]/15 text-[#1D5B96] dark:text-sky-400 border border-[#1D5B96]/30 touch-manipulation'
                       : 'w-full text-left block px-4 py-3 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-[#1E293B] touch-manipulation'
                   }
                 >
@@ -762,7 +761,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => navigateTo('contact', 'quote-form-card', null, true)}
-                className="w-full text-center bg-orange-500 hover:bg-orange-600 text-white font-bold text-sm px-4 py-3.5 rounded-xl shadow-md touch-manipulation"
+                className="w-full text-center bg-sky-500 hover:bg-sky-600 text-white font-bold text-sm px-4 py-3.5 rounded-xl shadow-md touch-manipulation"
               >
                 Book a Fleet Now
               </button>
@@ -778,7 +777,7 @@ export default function App() {
             <button
               type="button"
               onClick={goBack}
-              className="inline-flex items-center gap-2 bg-orange-500 hover:bg-orange-600 active:scale-95 text-white font-bold text-xs sm:text-sm px-4 py-2 rounded-xl shadow-md shadow-orange-500/20 transition-all cursor-pointer touch-manipulation"
+              className="inline-flex items-center gap-2 bg-sky-500 hover:bg-sky-600 active:scale-95 text-white font-bold text-xs sm:text-sm px-4 py-2 rounded-xl shadow-md shadow-sky-500/20 transition-all cursor-pointer touch-manipulation"
             >
               <ArrowLeft className="w-4 h-4" />
               <span>Back</span>
@@ -802,19 +801,19 @@ export default function App() {
         {/* =================================================================== */}
         {currentActivePage === 'home' && (
           <section className="block w-full">
-            {/* Full-Width Left-Aligned Highway Truck Hero Banner */}
+            {/* Full-Width Right-Aligned Highway Truck Hero Banner */}
             <div className="relative w-full min-h-[480px] sm:min-h-[550px] lg:min-h-[610px] flex items-center overflow-hidden bg-[#0B1120]">
               <FleetPhoto
                 sources={IMAGES.heroHighway}
                 alt="Sankalp Freightways Commercial Cargo Fleet on Indian Highway"
-                className="absolute inset-0 w-full h-full object-cover object-center lg:object-[75%_50%]"
+                className="absolute inset-0 w-full h-full object-cover object-center lg:object-[25%_50%]"
                 eager
               />
-              {/* Directional dark gradient on the left so left-aligned text is razor-sharp while truck remains visible on the right */}
-              <div className="absolute inset-0 bg-[#07111F]/70 lg:bg-gradient-to-r lg:from-[#07111F]/85 lg:via-[#07111F]/40 lg:to-transparent" />
+              {/* Directional dark gradient on the right so right-aligned text is razor-sharp while truck remains visible on the left */}
+              <div className="absolute inset-0 bg-[#07111F]/70 lg:bg-gradient-to-l lg:from-[#07111F]/85 lg:via-[#07111F]/40 lg:to-transparent" />
 
               <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
-                <div className="max-w-2xl lg:mr-auto text-center lg:text-left">
+                <div className="max-w-2xl lg:ml-auto text-center lg:text-right flex flex-col items-center lg:items-end">
                   <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#091526]/70 backdrop-blur-sm border border-white/25 text-[11px] sm:text-xs font-bold uppercase tracking-wider text-white mb-6">
                     <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                     <span>8 Years Expertise • 1,400+ Clients • All 28 States &amp; All Districts</span>
@@ -824,13 +823,13 @@ export default function App() {
                     Reliable Road Logistics &amp; Dedicated Fleet Solutions Across All India
                   </h1>
 
-                  <p className="text-base sm:text-xl text-slate-100/95 max-w-2xl mx-auto lg:mx-0 mt-5 leading-relaxed font-medium drop-shadow-[0_2px_10px_rgba(0,0,0,0.7)]">
+                  <p className="text-base sm:text-xl text-slate-100/95 max-w-2xl mx-auto lg:ml-auto lg:mr-0 mt-5 leading-relaxed font-medium drop-shadow-[0_2px_10px_rgba(0,0,0,0.7)]">
                     Deploying <strong className="text-white">6ft to 32ft &amp; 48ft trucks</strong>{' '}
                     carrying <strong className="text-white">0 to 70 tons</strong> for Manufacturing &amp;
                     Pharmaceuticals across every state and district connected by road in India.
                   </p>
 
-                  <div className="mt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                  <div className="mt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-end gap-4">
                     <button
                       type="button"
                       onClick={() => navigateTo('contact', 'quote-form-card', null, true)}
@@ -843,20 +842,20 @@ export default function App() {
                     <button
                       type="button"
                       onClick={() => navigateTo('fleet')}
-                      className="min-w-[210px] inline-flex items-center justify-center gap-2 bg-orange-600 hover:bg-orange-700 text-white font-bold px-8 py-4 rounded-md shadow-xl transition-all text-base cursor-pointer touch-manipulation"
+                      className="min-w-[210px] inline-flex items-center justify-center gap-2 bg-sky-600 hover:bg-sky-700 text-white font-bold px-8 py-4 rounded-md shadow-xl transition-all text-base cursor-pointer touch-manipulation"
                     >
                       <Truck className="w-4 h-4" />
                       <span>Explore 6ft–48ft Fleet</span>
                     </button>
                   </div>
 
-                  <div className="mt-10 pt-6 border-t border-white/20 flex flex-wrap items-center justify-center lg:justify-start gap-6 sm:gap-8 text-xs sm:text-sm font-bold text-white/95">
+                  <div className="mt-10 pt-6 border-t border-white/20 w-full flex flex-wrap items-center justify-center lg:justify-end gap-6 sm:gap-8 text-xs sm:text-sm font-bold text-white/95">
                     <span className="inline-flex items-center gap-2">
                       <ShieldCheck className="w-4 h-4 text-emerald-400" />
                       Pharma &amp; Factory Safe
                     </span>
                     <span className="inline-flex items-center gap-2">
-                      <MapPin className="w-4 h-4 text-orange-400" />
+                      <MapPin className="w-4 h-4 text-sky-400" />
                       All 28 States &amp; All Districts
                     </span>
                     <span className="inline-flex items-center gap-2">
@@ -873,7 +872,7 @@ export default function App() {
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
                 <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-4">
                   <div>
-                    <span className="text-[11px] font-bold uppercase tracking-wider text-orange-600 dark:text-orange-400">
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-sky-600 dark:text-sky-400">
                       Quick Fleet Placement • 6ft – 32ft &amp; 48ft
                     </span>
                     <h2 className="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">
@@ -885,7 +884,7 @@ export default function App() {
                     onClick={() =>
                       navigateTo('contact', 'quote-form-card', chosenFleetPreset, true)
                     }
-                    className="inline-flex items-center justify-center gap-2 bg-orange-600 hover:bg-orange-700 text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-lg shadow-sm transition-all self-start lg:self-auto"
+                    className="inline-flex items-center justify-center gap-2 bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-lg shadow-sm transition-all self-start lg:self-auto"
                   >
                     <span>Book Selected Fleet</span>
                     <ArrowUpRight className="w-4 h-4" />
@@ -921,7 +920,7 @@ export default function App() {
                         onClick={() => setChosenFleetPreset(opt.label)}
                         className={
                           isSelected
-                            ? 'w-full text-left p-4 rounded-xl border-2 border-[#1D5B96] dark:border-orange-500 bg-[#F8FAFC] dark:bg-[#17223B] flex items-center justify-between transition-all shadow-sm'
+                            ? 'w-full text-left p-4 rounded-xl border-2 border-[#1D5B96] dark:border-sky-500 bg-[#F8FAFC] dark:bg-[#17223B] flex items-center justify-between transition-all shadow-sm'
                             : 'w-full text-left p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-[#F8FAFC] dark:bg-[#0D1426] hover:border-slate-400 dark:hover:border-slate-600 flex items-center justify-between transition-all'
                         }
                       >
@@ -936,7 +935,7 @@ export default function App() {
                         <span
                           className={
                             isSelected
-                              ? 'text-xs font-extrabold text-white bg-[#1D5B96] dark:bg-orange-600 px-2.5 py-1 rounded ml-2 shrink-0'
+                              ? 'text-xs font-extrabold text-white bg-[#1D5B96] dark:bg-sky-600 px-2.5 py-1 rounded ml-2 shrink-0'
                               : 'text-xs font-bold text-slate-700 dark:text-slate-300 bg-slate-200/80 dark:bg-slate-800 px-2.5 py-1 rounded ml-2 shrink-0'
                           }
                         >
@@ -950,11 +949,11 @@ export default function App() {
             </div>
 
             {/* Enterprise KPI Strip */}
-            <div className="bg-[#0F172A] text-white border-b border-slate-800">
+            <div className="bg-gradient-to-r from-[#16497A] via-[#1D5B96] to-[#0E3A66] dark:from-[#0B172A] dark:via-[#13294B] dark:to-[#0B172A] text-white border-b border-slate-200/20 dark:border-slate-800">
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
                 <div className="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-slate-800">
                   <div className="px-4 py-3 text-center">
-                    <p className="text-2xl sm:text-3xl font-extrabold text-orange-400">1,400+</p>
+                    <p className="text-2xl sm:text-3xl font-extrabold text-sky-400">1,400+</p>
                     <p className="text-xs sm:text-sm text-slate-300 mt-1 font-medium">
                       Existing Manufacturing &amp; Pharma Clients
                     </p>
@@ -988,7 +987,7 @@ export default function App() {
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="text-center mb-12">
                   <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0B2C52] dark:text-white tracking-tight">
-                    Our Freight <span className="text-[#1D5B96] dark:text-orange-400">Services</span>
+                    Our Freight <span className="text-[#1D5B96] dark:text-sky-400">Services</span>
                   </h2>
                   <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-2xl mx-auto mt-2.5">
                     Dedicated 6ft to 48ft road transport solutions tailored for Manufacturing,
@@ -1009,7 +1008,7 @@ export default function App() {
                       </div>
                       <div className="p-6 text-center">
                         <h3 className="text-xl font-extrabold text-[#0B2C52] dark:text-white">
-                          Pan-India <span className="text-[#1D5B96] dark:text-orange-400">Regional</span>
+                          Pan-India <span className="text-[#1D5B96] dark:text-sky-400">Regional</span>
                         </h3>
                         <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
                           Learn more about the wide range of 6ft–14ft LCV &amp; interstate road
@@ -1041,7 +1040,7 @@ export default function App() {
                       </div>
                       <div className="p-6 text-center">
                         <h3 className="text-xl font-extrabold text-[#0B2C52] dark:text-white">
-                          Pharma &amp; <span className="text-[#1D5B96] dark:text-orange-400">Sensitive Freight</span>
+                          Pharma &amp; <span className="text-[#1D5B96] dark:text-sky-400">Sensitive Freight</span>
                         </h3>
                         <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
                           We are fully equipped with sanitized 17ft–32ft closed containers to ensure
@@ -1073,7 +1072,7 @@ export default function App() {
                       </div>
                       <div className="p-6 text-center">
                         <h3 className="text-xl font-extrabold text-[#0B2C52] dark:text-white">
-                          Heavy <span className="text-[#1D5B96] dark:text-orange-400">Fleet (Up to 70T)</span>
+                          Heavy <span className="text-[#1D5B96] dark:text-sky-400">Fleet (Up to 70T)</span>
                         </h3>
                         <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
                           Sankalp Freightways deploys 24ft–48ft multi-axle trucks and flatbed/low-bed
@@ -1096,8 +1095,8 @@ export default function App() {
               </div>
             </div>
 
-            {/* WELCOME TO SANKALP FREIGHTWAYS (NAVY SPLIT + 4 UNIQUE IMAGE COLLAGE) */}
-            <div className="bg-[#09325C] dark:bg-[#081224] text-white py-16 sm:py-20 border-b border-slate-800">
+            {/* WELCOME TO SANKALP FREIGHTWAYS (GRADIENT SPLIT + 4 UNIQUE IMAGE COLLAGE) */}
+            <div className="bg-gradient-to-br from-[#16497A] via-[#1D5B96] to-[#0E3A66] dark:from-[#0B172A] dark:via-[#122645] dark:to-[#081224] text-white py-16 sm:py-20 border-b border-slate-200/20 dark:border-slate-800">
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
                   {/* Left 2x2 Photo Grid (4 Completely Unique Logistics Images) */}
@@ -1166,7 +1165,7 @@ export default function App() {
                       <button
                         type="button"
                         onClick={() => navigateTo('contact', 'quote-form-card', null, true)}
-                        className="inline-flex items-center justify-center gap-2 bg-orange-500 hover:bg-orange-600 text-white font-bold text-sm px-7 py-3.5 rounded-md shadow-lg transition-all"
+                        className="inline-flex items-center justify-center gap-2 bg-sky-500 hover:bg-sky-600 text-white font-bold text-sm px-7 py-3.5 rounded-md shadow-lg transition-all"
                       >
                         <span>Book a Fleet</span>
                         <ArrowRight className="w-4 h-4" />
@@ -1182,7 +1181,7 @@ export default function App() {
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
                   <div className="bg-white dark:bg-[#11192E] border border-slate-200/90 dark:border-slate-800 rounded-lg p-8 text-center shadow-sm hover:shadow-md transition-all">
-                    <div className="w-12 h-12 mx-auto mb-4 text-[#0B2C52] dark:text-orange-400 flex items-center justify-center">
+                    <div className="w-12 h-12 mx-auto mb-4 text-[#0B2C52] dark:text-sky-400 flex items-center justify-center">
                       <MapPin className="w-10 h-10 stroke-[1.75]" />
                     </div>
                     <h3 className="text-lg font-extrabold text-[#0B2C52] dark:text-white">
@@ -1196,7 +1195,7 @@ export default function App() {
                   </div>
 
                   <div className="bg-white dark:bg-[#11192E] border border-slate-200/90 dark:border-slate-800 rounded-lg p-8 text-center shadow-sm hover:shadow-md transition-all">
-                    <div className="w-12 h-12 mx-auto mb-4 text-[#0B2C52] dark:text-orange-400 flex items-center justify-center">
+                    <div className="w-12 h-12 mx-auto mb-4 text-[#0B2C52] dark:text-sky-400 flex items-center justify-center">
                       <Truck className="w-10 h-10 stroke-[1.75]" />
                     </div>
                     <h3 className="text-lg font-extrabold text-[#0B2C52] dark:text-white">
@@ -1210,7 +1209,7 @@ export default function App() {
                   </div>
 
                   <div className="bg-white dark:bg-[#11192E] border border-slate-200/90 dark:border-slate-800 rounded-lg p-8 text-center shadow-sm hover:shadow-md transition-all">
-                    <div className="w-12 h-12 mx-auto mb-4 text-[#0B2C52] dark:text-orange-400 flex items-center justify-center">
+                    <div className="w-12 h-12 mx-auto mb-4 text-[#0B2C52] dark:text-sky-400 flex items-center justify-center">
                       <UserCheck className="w-10 h-10 stroke-[1.75]" />
                     </div>
                     <h3 className="text-lg font-extrabold text-[#0B2C52] dark:text-white">
@@ -1224,7 +1223,7 @@ export default function App() {
                   </div>
 
                   <div className="bg-white dark:bg-[#11192E] border border-slate-200/90 dark:border-slate-800 rounded-lg p-8 text-center shadow-sm hover:shadow-md transition-all">
-                    <div className="w-12 h-12 mx-auto mb-4 text-[#0B2C52] dark:text-orange-400 flex items-center justify-center">
+                    <div className="w-12 h-12 mx-auto mb-4 text-[#0B2C52] dark:text-sky-400 flex items-center justify-center">
                       <Factory className="w-10 h-10 stroke-[1.75]" />
                     </div>
                     <h3 className="text-lg font-extrabold text-[#0B2C52] dark:text-white">
@@ -1238,7 +1237,7 @@ export default function App() {
                   </div>
 
                   <div className="bg-white dark:bg-[#11192E] border border-slate-200/90 dark:border-slate-800 rounded-lg p-8 text-center shadow-sm hover:shadow-md transition-all">
-                    <div className="w-12 h-12 mx-auto mb-4 text-[#0B2C52] dark:text-orange-400 flex items-center justify-center">
+                    <div className="w-12 h-12 mx-auto mb-4 text-[#0B2C52] dark:text-sky-400 flex items-center justify-center">
                       <Pill className="w-10 h-10 stroke-[1.75]" />
                     </div>
                     <h3 className="text-lg font-extrabold text-[#0B2C52] dark:text-white">
@@ -1252,7 +1251,7 @@ export default function App() {
                   </div>
 
                   <div className="bg-white dark:bg-[#11192E] border border-slate-200/90 dark:border-slate-800 rounded-lg p-8 text-center shadow-sm hover:shadow-md transition-all">
-                    <div className="w-12 h-12 mx-auto mb-4 text-[#0B2C52] dark:text-orange-400 flex items-center justify-center">
+                    <div className="w-12 h-12 mx-auto mb-4 text-[#0B2C52] dark:text-sky-400 flex items-center justify-center">
                       <ShieldCheck className="w-10 h-10 stroke-[1.75]" />
                     </div>
                     <h3 className="text-lg font-extrabold text-[#0B2C52] dark:text-white">
@@ -1273,7 +1272,7 @@ export default function App() {
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="text-center max-w-3xl mx-auto mb-12">
                   <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0B2C52] dark:text-white tracking-tight">
-                    Industries / <span className="text-[#1D5B96] dark:text-orange-400">Services</span>
+                    Industries / <span className="text-[#1D5B96] dark:text-sky-400">Services</span>
                   </h2>
                   <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-4 leading-relaxed">
                     Sankalp Freightways offers a complete road freight management solution across
@@ -1297,7 +1296,7 @@ export default function App() {
                         onClick={() => navigateTo('industries')}
                         className="text-left group focus:outline-none"
                       >
-                        <h3 className="text-2xl font-extrabold text-[#0B2C52] dark:text-white group-hover:text-[#1D5B96] dark:group-hover:text-orange-400 transition-colors">
+                        <h3 className="text-2xl font-extrabold text-[#0B2C52] dark:text-white group-hover:text-[#1D5B96] dark:group-hover:text-sky-400 transition-colors">
                           Industries
                         </h3>
                       </button>
@@ -1313,9 +1312,9 @@ export default function App() {
                             <button
                               type="button"
                               onClick={() => navigateTo('industries')}
-                              className="flex items-center gap-2.5 text-left hover:text-[#1D5B96] dark:hover:text-orange-400 transition-colors group"
+                              className="flex items-center gap-2.5 text-left hover:text-[#1D5B96] dark:hover:text-sky-400 transition-colors group"
                             >
-                              <ArrowRight className="w-4 h-4 text-[#1D5B96] dark:text-orange-400 shrink-0 group-hover:translate-x-1 transition-transform" />
+                              <ArrowRight className="w-4 h-4 text-[#1D5B96] dark:text-sky-400 shrink-0 group-hover:translate-x-1 transition-transform" />
                               <span>{item}</span>
                             </button>
                           </li>
@@ -1325,7 +1324,7 @@ export default function App() {
                         <button
                           type="button"
                           onClick={() => navigateTo('industries')}
-                          className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-[#1D5B96] dark:text-orange-400 hover:underline"
+                          className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-[#1D5B96] dark:text-sky-400 hover:underline"
                         >
                           <span>Explore All Industries</span>
                           <ArrowRight className="w-3.5 h-3.5" />
@@ -1353,7 +1352,7 @@ export default function App() {
                         onClick={() => navigateTo('fleet')}
                         className="text-left group focus:outline-none"
                       >
-                        <h3 className="text-2xl font-extrabold text-[#0B2C52] dark:text-white group-hover:text-[#1D5B96] dark:group-hover:text-orange-400 transition-colors">
+                        <h3 className="text-2xl font-extrabold text-[#0B2C52] dark:text-white group-hover:text-[#1D5B96] dark:group-hover:text-sky-400 transition-colors">
                           Services
                         </h3>
                       </button>
@@ -1362,9 +1361,9 @@ export default function App() {
                           <button
                             type="button"
                             onClick={() => navigateTo('fleet')}
-                            className="flex items-center gap-2.5 text-left hover:text-[#1D5B96] dark:hover:text-orange-400 transition-colors group"
+                            className="flex items-center gap-2.5 text-left hover:text-[#1D5B96] dark:hover:text-sky-400 transition-colors group"
                           >
-                            <ArrowRight className="w-4 h-4 text-[#1D5B96] dark:text-orange-400 shrink-0 group-hover:translate-x-1 transition-transform" />
+                            <ArrowRight className="w-4 h-4 text-[#1D5B96] dark:text-sky-400 shrink-0 group-hover:translate-x-1 transition-transform" />
                             <span>6ft – 14ft Regional &amp; Feeder LCVs (0–5T).</span>
                           </button>
                         </li>
@@ -1372,9 +1371,9 @@ export default function App() {
                           <button
                             type="button"
                             onClick={() => navigateTo('fleet')}
-                            className="flex items-center gap-2.5 text-left hover:text-[#1D5B96] dark:hover:text-orange-400 transition-colors group"
+                            className="flex items-center gap-2.5 text-left hover:text-[#1D5B96] dark:hover:text-sky-400 transition-colors group"
                           >
-                            <ArrowRight className="w-4 h-4 text-[#1D5B96] dark:text-orange-400 shrink-0 group-hover:translate-x-1 transition-transform" />
+                            <ArrowRight className="w-4 h-4 text-[#1D5B96] dark:text-sky-400 shrink-0 group-hover:translate-x-1 transition-transform" />
                             <span>17ft – 32ft Sealed Pharma Containers (5–25T).</span>
                           </button>
                         </li>
@@ -1382,9 +1381,9 @@ export default function App() {
                           <button
                             type="button"
                             onClick={() => navigateTo('fleet')}
-                            className="flex items-center gap-2.5 text-left hover:text-[#1D5B96] dark:hover:text-orange-400 transition-colors group"
+                            className="flex items-center gap-2.5 text-left hover:text-[#1D5B96] dark:hover:text-sky-400 transition-colors group"
                           >
-                            <ArrowRight className="w-4 h-4 text-[#1D5B96] dark:text-orange-400 shrink-0 group-hover:translate-x-1 transition-transform" />
+                            <ArrowRight className="w-4 h-4 text-[#1D5B96] dark:text-sky-400 shrink-0 group-hover:translate-x-1 transition-transform" />
                             <span>24ft – 32ft Multi-Axle Open Trucks (16–40T).</span>
                           </button>
                         </li>
@@ -1392,9 +1391,9 @@ export default function App() {
                           <button
                             type="button"
                             onClick={() => navigateTo('fleet')}
-                            className="flex items-center gap-2.5 text-left hover:text-[#1D5B96] dark:hover:text-orange-400 transition-colors group"
+                            className="flex items-center gap-2.5 text-left hover:text-[#1D5B96] dark:hover:text-sky-400 transition-colors group"
                           >
-                            <ArrowRight className="w-4 h-4 text-[#1D5B96] dark:text-orange-400 shrink-0 group-hover:translate-x-1 transition-transform" />
+                            <ArrowRight className="w-4 h-4 text-[#1D5B96] dark:text-sky-400 shrink-0 group-hover:translate-x-1 transition-transform" />
                             <span>40ft – 48ft Heavy Trailers &amp; ODC (25–70T).</span>
                           </button>
                         </li>
@@ -1402,9 +1401,9 @@ export default function App() {
                           <button
                             type="button"
                             onClick={() => navigateTo('network')}
-                            className="flex items-center gap-2.5 text-left hover:text-[#1D5B96] dark:hover:text-orange-400 transition-colors group"
+                            className="flex items-center gap-2.5 text-left hover:text-[#1D5B96] dark:hover:text-sky-400 transition-colors group"
                           >
-                            <ArrowRight className="w-4 h-4 text-[#1D5B96] dark:text-orange-400 shrink-0 group-hover:translate-x-1 transition-transform" />
+                            <ArrowRight className="w-4 h-4 text-[#1D5B96] dark:text-sky-400 shrink-0 group-hover:translate-x-1 transition-transform" />
                             <span>All 28 States &amp; All Districts Direct FTL.</span>
                           </button>
                         </li>
@@ -1413,7 +1412,7 @@ export default function App() {
                         <button
                           type="button"
                           onClick={() => navigateTo('fleet')}
-                          className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-[#1D5B96] dark:text-orange-400 hover:underline"
+                          className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-[#1D5B96] dark:text-sky-400 hover:underline"
                         >
                           <span>Explore 6ft–48ft Fleet &amp; Services</span>
                           <ArrowRight className="w-3.5 h-3.5" />
@@ -1443,7 +1442,7 @@ export default function App() {
                   {/* Left Mission Copy */}
                   <div className="lg:col-span-6 space-y-4">
                     <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0B2C52] dark:text-white tracking-tight">
-                      Our <span className="text-[#1D5B96] dark:text-orange-400">Mission</span>
+                      Our <span className="text-[#1D5B96] dark:text-sky-400">Mission</span>
                     </h2>
                     <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
                       Our mission is to provide the most dependable road logistics experience across
@@ -1505,7 +1504,7 @@ export default function App() {
             <div className="py-14 sm:py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
               <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
                 <div>
-                  <span className="text-xs font-bold uppercase tracking-widest text-orange-600 dark:text-orange-400">
+                  <span className="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">
                     End-to-End Logistics Architecture
                   </span>
                   <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1.5">
@@ -1524,7 +1523,7 @@ export default function App() {
                       onClick={() => setHomePillarTab(tab.id)}
                       className={
                         homePillarTab === tab.id
-                          ? 'px-3.5 py-2 rounded-md text-xs font-bold bg-[#0F172A] dark:bg-orange-600 text-white transition-all'
+                          ? 'px-3.5 py-2 rounded-md text-xs font-bold bg-[#0F172A] dark:bg-sky-600 text-white transition-all'
                           : 'px-3.5 py-2 rounded-md text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all'
                       }
                     >
@@ -1536,10 +1535,10 @@ export default function App() {
 
               {homePillarTab === 'fleet' && (
                 <div className="grid md:grid-cols-3 gap-6">
-                  <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 border-t-4 border-t-orange-500 rounded-xl p-6 shadow-sm flex flex-col justify-between">
+                  <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 border-t-4 border-t-sky-500 rounded-xl p-6 shadow-sm flex flex-col justify-between">
                     <div>
                       <div className="flex items-center justify-between mb-3">
-                        <span className="text-xs font-extrabold uppercase tracking-wider text-orange-600 dark:text-orange-400">
+                        <span className="text-xs font-extrabold uppercase tracking-wider text-sky-600 dark:text-sky-400">
                           6ft – 14ft • 0 – 5 Tons
                         </span>
                         <Truck className="w-4 h-4 text-slate-400" />
@@ -1559,7 +1558,7 @@ export default function App() {
                       <button
                         type="button"
                         onClick={() => navigateTo('fleet')}
-                        className="text-xs font-bold text-orange-600 dark:text-orange-400 hover:underline inline-flex items-center gap-1"
+                        className="text-xs font-bold text-sky-600 dark:text-sky-400 hover:underline inline-flex items-center gap-1"
                       >
                         Specs <ArrowRight className="w-3.5 h-3.5" />
                       </button>
@@ -1640,8 +1639,8 @@ export default function App() {
                       seals for APIs, tablets, and healthcare supplies.
                     </p>
                   </div>
-                  <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 border-t-4 border-t-orange-500 rounded-xl p-6 shadow-sm">
-                    <span className="text-xs font-extrabold uppercase tracking-wider text-orange-600 dark:text-orange-400">
+                  <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 border-t-4 border-t-sky-500 rounded-xl p-6 shadow-sm">
+                    <span className="text-xs font-extrabold uppercase tracking-wider text-sky-600 dark:text-sky-400">
                       620+ Manufacturing Plants
                     </span>
                     <h3 className="text-lg font-extrabold text-slate-900 dark:text-white mt-2">
@@ -1669,8 +1668,8 @@ export default function App() {
 
               {homePillarTab === 'network' && (
                 <div className="grid md:grid-cols-3 gap-6">
-                  <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 border-t-4 border-t-orange-500 rounded-xl p-6 shadow-sm">
-                    <span className="text-xs font-extrabold uppercase tracking-wider text-orange-600 dark:text-orange-400">
+                  <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 border-t-4 border-t-sky-500 rounded-xl p-6 shadow-sm">
+                    <span className="text-xs font-extrabold uppercase tracking-wider text-sky-600 dark:text-sky-400">
                       All 28 States &amp; 8 UTs
                     </span>
                     <h3 className="text-lg font-extrabold text-slate-900 dark:text-white mt-2">
@@ -1712,7 +1711,7 @@ export default function App() {
             {/* Enterprise Dispatch Standards on Home */}
             <div className="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-slate-200 dark:border-slate-800">
               <div className="text-center max-w-3xl mx-auto mb-12">
-                <span className="text-xs font-bold uppercase tracking-widest text-orange-600 dark:text-orange-400">
+                <span className="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">
                   Enterprise Dispatch Standards
                 </span>
                 <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 dark:text-white mt-2">
@@ -1726,7 +1725,7 @@ export default function App() {
 
               <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 rounded-2xl p-6">
-                  <div className="w-11 h-11 rounded-xl bg-orange-500/15 border border-orange-500/30 flex items-center justify-center text-orange-500 mb-4">
+                  <div className="w-11 h-11 rounded-xl bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-sky-500 mb-4">
                     <Clock className="w-5 h-5" />
                   </div>
                   <h3 className="text-base font-extrabold text-slate-900 dark:text-white">
@@ -1833,10 +1832,10 @@ export default function App() {
                       Home
                     </button>
                     <span>/</span>
-                    <span className="text-orange-400 font-bold">About Us</span>
+                    <span className="text-sky-400 font-bold">About Us</span>
                   </div>
 
-                  <span className="block text-xs font-extrabold uppercase tracking-[0.2em] text-orange-400 mb-2">
+                  <span className="block text-xs font-extrabold uppercase tracking-[0.2em] text-sky-400 mb-2">
                     Company Profile • 8 Years Road Logistics Legacy
                   </span>
 
@@ -1881,7 +1880,7 @@ export default function App() {
 
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
                     <div className="p-4 rounded-xl bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800">
-                      <p className="text-xl font-extrabold text-orange-500">8+ Yrs</p>
+                      <p className="text-xl font-extrabold text-sky-500">8+ Yrs</p>
                       <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
                         Industry Expertise
                       </p>
@@ -1918,7 +1917,7 @@ export default function App() {
 
                   <div className="grid sm:grid-cols-2 gap-4">
                     <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 rounded-xl p-5 flex items-start gap-3">
-                      <div className="w-10 h-10 rounded-lg bg-orange-500/15 border border-orange-500/30 flex items-center justify-center text-orange-500 shrink-0">
+                      <div className="w-10 h-10 rounded-lg bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-sky-500 shrink-0">
                         <Award className="w-5 h-5" />
                       </div>
                       <div>
@@ -1961,8 +1960,8 @@ export default function App() {
                     sealed 14ft–32ft closed containers.
                   </p>
                 </div>
-                <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 border-t-4 border-t-orange-500 rounded-xl p-6">
-                  <span className="text-2xl font-extrabold text-orange-500">620+</span>
+                <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 border-t-4 border-t-sky-500 rounded-xl p-6">
+                  <span className="text-2xl font-extrabold text-sky-500">620+</span>
                   <h3 className="text-base font-bold text-slate-900 dark:text-white mt-2">
                     Manufacturing &amp; Engineering Units
                   </h3>
@@ -1986,7 +1985,7 @@ export default function App() {
               </div>
 
               {/* Bottom CTA */}
-              <div className="bg-[#0F172A] border border-slate-800 rounded-2xl p-8 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6">
+              <div className="bg-gradient-to-r from-[#16497A] via-[#1D5B96] to-[#0F294A] dark:from-[#0F172A] dark:via-[#162844] dark:to-[#0F172A] border border-slate-700/50 dark:border-slate-800 rounded-2xl p-8 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6">
                 <div>
                   <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
                     Join 1,400+ Businesses Moving Goods With Sankalp Freightways
@@ -1999,7 +1998,7 @@ export default function App() {
                 <button
                   type="button"
                   onClick={() => navigateTo('contact', 'quote-form-card', null, true)}
-                  className="shrink-0 bg-orange-600 hover:bg-orange-700 text-white font-bold px-7 py-4 rounded-lg shadow-sm transition-all"
+                  className="shrink-0 bg-sky-600 hover:bg-sky-700 text-white font-bold px-7 py-4 rounded-lg shadow-sm transition-all"
                 >
                   Contact Dispatch Desk
                 </button>
@@ -2034,10 +2033,10 @@ export default function App() {
                       Home
                     </button>
                     <span>/</span>
-                    <span className="text-orange-400 font-bold">Our Fleet</span>
+                    <span className="text-sky-400 font-bold">Our Fleet</span>
                   </div>
 
-                  <span className="block text-xs font-extrabold uppercase tracking-[0.2em] text-orange-400 mb-2">
+                  <span className="block text-xs font-extrabold uppercase tracking-[0.2em] text-sky-400 mb-2">
                     6ft – 32ft &amp; 48ft Vehicle Lineup • Pan-India Permit Ready
                   </span>
 
@@ -2056,7 +2055,7 @@ export default function App() {
                     <button
                       type="button"
                       onClick={() => navigateTo('contact', 'quote-form-card', null, true)}
-                      className="inline-flex items-center gap-2 bg-orange-600 hover:bg-orange-700 text-white font-bold text-sm px-6 py-3 rounded-lg shadow-lg transition-all cursor-pointer touch-manipulation"
+                      className="inline-flex items-center gap-2 bg-sky-600 hover:bg-sky-700 text-white font-bold text-sm px-6 py-3 rounded-lg shadow-lg transition-all cursor-pointer touch-manipulation"
                     >
                       <span>Book 6ft – 48ft Fleet</span>
                       <ArrowRight className="w-4 h-4" />
@@ -2079,7 +2078,7 @@ export default function App() {
                         className="w-full h-full object-cover"
                       />
                       <div className="absolute top-4 left-4 flex gap-2">
-                        <span className="text-xs font-extrabold px-3 py-1 rounded bg-orange-600 text-white shadow">
+                        <span className="text-xs font-extrabold px-3 py-1 rounded bg-sky-600 text-white shadow">
                           Length: 6ft – 14ft
                         </span>
                         <span className="text-xs font-extrabold px-3 py-1 rounded bg-[#0F172A]/90 text-white border border-slate-700">
@@ -2123,7 +2122,7 @@ export default function App() {
                           true
                         )
                       }
-                      className="w-full py-3.5 rounded-lg bg-orange-600 hover:bg-orange-700 text-white text-sm font-bold transition-all inline-flex items-center justify-center gap-2"
+                      className="w-full py-3.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-sm font-bold transition-all inline-flex items-center justify-center gap-2"
                     >
                       <span>Book 6ft – 14ft Fleet</span>
                       <ArrowRight className="w-4 h-4" />
@@ -2185,7 +2184,7 @@ export default function App() {
                           true
                         )
                       }
-                      className="w-full py-3.5 rounded-lg bg-orange-600 hover:bg-orange-700 text-white text-sm font-bold transition-all inline-flex items-center justify-center gap-2"
+                      className="w-full py-3.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-sm font-bold transition-all inline-flex items-center justify-center gap-2"
                     >
                       <span>Book 17ft – 32ft Container</span>
                       <ArrowRight className="w-4 h-4" />
@@ -2246,7 +2245,7 @@ export default function App() {
                           true
                         )
                       }
-                      className="w-full py-3.5 rounded-lg bg-orange-600 hover:bg-orange-700 text-white text-sm font-bold transition-all inline-flex items-center justify-center gap-2"
+                      className="w-full py-3.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-sm font-bold transition-all inline-flex items-center justify-center gap-2"
                     >
                       <span>Book Multi-Axle Fleet</span>
                       <ArrowRight className="w-4 h-4" />
@@ -2308,7 +2307,7 @@ export default function App() {
                           true
                         )
                       }
-                      className="w-full py-3.5 rounded-lg bg-orange-600 hover:bg-orange-700 text-white text-sm font-bold transition-all inline-flex items-center justify-center gap-2"
+                      className="w-full py-3.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-sm font-bold transition-all inline-flex items-center justify-center gap-2"
                     >
                       <span>Book 48ft Heavy Trailer</span>
                       <ArrowRight className="w-4 h-4" />
@@ -2321,7 +2320,7 @@ export default function App() {
               <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-8 shadow-sm">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
                   <div>
-                    <span className="text-xs font-bold uppercase tracking-widest text-orange-600 dark:text-orange-400">
+                    <span className="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">
                       6ft – 48ft Technical Chart
                     </span>
                     <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-1">
@@ -2349,7 +2348,7 @@ export default function App() {
                         <td className="py-3.5 px-4 font-bold text-slate-900 dark:text-white">
                           Mini Trucks / Pickup LCV
                         </td>
-                        <td className="py-3.5 px-4 font-semibold text-orange-600 dark:text-orange-400">
+                        <td className="py-3.5 px-4 font-semibold text-sky-600 dark:text-sky-400">
                           6ft – 10ft
                         </td>
                         <td className="py-3.5 px-4 font-semibold">0 – 2.5 Tons</td>
@@ -2367,7 +2366,7 @@ export default function App() {
                                 true
                               )
                             }
-                            className="text-xs font-bold text-orange-600 dark:text-orange-400 hover:underline"
+                            className="text-xs font-bold text-sky-600 dark:text-sky-400 hover:underline"
                           >
                             Book →
                           </button>
@@ -2377,7 +2376,7 @@ export default function App() {
                         <td className="py-3.5 px-4 font-bold text-slate-900 dark:text-white">
                           Medium LCV / Eicher
                         </td>
-                        <td className="py-3.5 px-4 font-semibold text-orange-600 dark:text-orange-400">
+                        <td className="py-3.5 px-4 font-semibold text-sky-600 dark:text-sky-400">
                           14ft – 17ft
                         </td>
                         <td className="py-3.5 px-4 font-semibold">3 – 7 Tons</td>
@@ -2395,7 +2394,7 @@ export default function App() {
                                 true
                               )
                             }
-                            className="text-xs font-bold text-orange-600 dark:text-orange-400 hover:underline"
+                            className="text-xs font-bold text-sky-600 dark:text-sky-400 hover:underline"
                           >
                             Book →
                           </button>
@@ -2652,7 +2651,7 @@ export default function App() {
                 </div>
 
                 {/* Core Specialty #2: Manufacturing & Heavy Engineering */}
-                <div className="bg-white dark:bg-[#11192E] border-2 border-orange-500/40 rounded-2xl overflow-hidden shadow-sm flex flex-col justify-between">
+                <div className="bg-white dark:bg-[#11192E] border-2 border-sky-500/40 rounded-2xl overflow-hidden shadow-sm flex flex-col justify-between">
                   <div>
                     <div className="h-56 bg-[#0F172A] relative overflow-hidden">
                       <FleetPhoto
@@ -2662,15 +2661,15 @@ export default function App() {
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#091526]/85 via-transparent to-transparent" />
                       <div className="absolute top-4 left-4 right-4 flex items-center justify-between">
-                        <span className="text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded bg-orange-600 text-white shadow">
+                        <span className="text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded bg-sky-600 text-white shadow">
                           Core Specialty #2
                         </span>
-                        <span className="text-xs font-bold px-3 py-1 rounded bg-[#0F172A]/90 text-orange-300 border border-orange-500/40">
+                        <span className="text-xs font-bold px-3 py-1 rounded bg-[#0F172A]/90 text-sky-300 border border-sky-500/40">
                           620+ Mfg Plants
                         </span>
                       </div>
                       <div className="absolute bottom-3.5 left-4 right-4 flex items-center gap-2.5 text-white">
-                        <Factory className="w-5 h-5 text-orange-400 shrink-0" />
+                        <Factory className="w-5 h-5 text-sky-400 shrink-0" />
                         <span className="text-xs sm:text-sm font-bold">
                           14ft – 48ft Multi-Axle &amp; Heavy Trailers (Up to 70 Tons)
                         </span>
@@ -2688,24 +2687,24 @@ export default function App() {
                       </p>
                       <ul className="space-y-2.5 mt-5 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
                         <li className="flex items-center gap-2.5">
-                          <CheckCircle2 className="w-4 h-4 text-orange-500 shrink-0" /> JIT
+                          <CheckCircle2 className="w-4 h-4 text-sky-500 shrink-0" /> JIT
                           (Just-In-Time) factory gate placement to prevent line stoppages
                         </li>
                         <li className="flex items-center gap-2.5">
-                          <CheckCircle2 className="w-4 h-4 text-orange-500 shrink-0" /> Heavy
+                          <CheckCircle2 className="w-4 h-4 text-sky-500 shrink-0" /> Heavy
                           machinery, steel coils, castings &amp; plant equipment up to 70T
                         </li>
                         <li className="flex items-center gap-2.5">
-                          <CheckCircle2 className="w-4 h-4 text-orange-500 shrink-0" /> Dedicated
+                          <CheckCircle2 className="w-4 h-4 text-sky-500 shrink-0" /> Dedicated
                           monthly contract fleets &amp; on-demand FTL support
                         </li>
                         <li className="flex items-center gap-2.5">
-                          <CheckCircle2 className="w-4 h-4 text-orange-500 shrink-0" /> Overhead
+                          <CheckCircle2 className="w-4 h-4 text-sky-500 shrink-0" /> Overhead
                           EOT crane-compatible open decks, flatbed &amp; low-bed trailers
                         </li>
                       </ul>
-                      <div className="mt-5 p-4 rounded-xl bg-orange-500/5 border border-orange-500/20 text-xs text-slate-600 dark:text-slate-300">
-                        <strong className="text-orange-700 dark:text-orange-300 block mb-1">
+                      <div className="mt-5 p-4 rounded-xl bg-sky-500/5 border border-sky-500/20 text-xs text-slate-600 dark:text-slate-300">
+                        <strong className="text-sky-700 dark:text-sky-300 block mb-1">
                           Manufacturing &amp; Industrial Cargo Handled:
                         </strong>
                         CNC Machines, Transformers, Boilers, Turbines, Structural Steel, HR/CR
@@ -2740,7 +2739,7 @@ export default function App() {
                             true
                           )
                         }
-                        className="inline-flex items-center gap-2 text-sm font-bold text-orange-600 dark:text-orange-400 hover:underline"
+                        className="inline-flex items-center gap-2 text-sm font-bold text-sky-600 dark:text-sky-400 hover:underline"
                       >
                         <span>Request Manufacturing Fleet Support</span>
                         <ArrowRight className="w-4 h-4" />
@@ -2754,7 +2753,7 @@ export default function App() {
               <div className="mb-14">
                 <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-6 gap-2">
                   <div>
-                    <span className="text-xs font-bold uppercase tracking-widest text-orange-600 dark:text-orange-400">
+                    <span className="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">
                       Multi-Industry Road Capability
                     </span>
                     <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">
@@ -2898,7 +2897,7 @@ export default function App() {
                   </div>
                 </div>
 
-                {/* Bottom 4 Additional Specialized Industry Cards (Each with Unique Image & Detailed Explanation) */}
+                {/* Bottom 4 Additional Specialized Industry Cards */}
                 <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
                   <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden shadow-sm flex flex-col justify-between">
                     <div>
@@ -2941,13 +2940,13 @@ export default function App() {
                           alt="Metals Aluminium Coils and Industrial Pipes Heavy Trailer"
                           className="w-full h-full object-cover"
                         />
-                        <span className="absolute top-3 left-3 text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded bg-orange-600 text-white">
+                        <span className="absolute top-3 left-3 text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded bg-sky-600 text-white">
                           32ft – 48ft Trailers
                         </span>
                       </div>
                       <div className="p-5">
                         <div className="flex items-center gap-2 mb-2">
-                          <Scale className="w-5 h-5 text-orange-500 shrink-0" />
+                          <Scale className="w-5 h-5 text-sky-500 shrink-0" />
                           <h4 className="text-base font-bold text-slate-900 dark:text-white">
                             Metals, Aluminium &amp; Pipes
                           </h4>
@@ -2960,7 +2959,7 @@ export default function App() {
                       </div>
                     </div>
                     <div className="px-5 pb-5">
-                      <p className="text-[11px] font-semibold text-orange-600 dark:text-orange-400 pt-3 border-t border-slate-200 dark:border-slate-800">
+                      <p className="text-[11px] font-semibold text-sky-600 dark:text-sky-400 pt-3 border-t border-slate-200 dark:border-slate-800">
                         Capacity: 20 – 70 Tons • Open &amp; Flatbed
                       </p>
                     </div>
@@ -3038,7 +3037,7 @@ export default function App() {
               <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-8 shadow-sm">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
                   <div>
-                    <span className="text-xs font-bold uppercase tracking-widest text-orange-600 dark:text-orange-400">
+                    <span className="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">
                       Cargo Handling Standards &amp; Industrial Corridors
                     </span>
                     <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-1">
@@ -3048,7 +3047,7 @@ export default function App() {
                   <button
                     type="button"
                     onClick={() => navigateTo('contact', 'quote-form-card', null, true)}
-                    className="inline-flex items-center gap-2 bg-orange-600 hover:bg-orange-700 text-white text-xs font-bold px-4 py-2.5 rounded-lg transition-all"
+                    className="inline-flex items-center gap-2 bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold px-4 py-2.5 rounded-lg transition-all"
                   >
                     <span>Book Industry Fleet</span>
                     <ArrowRight className="w-3.5 h-3.5" />
@@ -3070,7 +3069,7 @@ export default function App() {
                     </p>
                   </div>
                   <div className="p-5 rounded-xl bg-slate-50 dark:bg-[#070B14] border border-slate-200 dark:border-slate-800 space-y-2">
-                    <span className="font-extrabold text-orange-600 dark:text-orange-400 uppercase tracking-wider">
+                    <span className="font-extrabold text-sky-600 dark:text-sky-400 uppercase tracking-wider">
                       Factory Raw &amp; Finished Goods
                     </span>
                     <p className="text-sm font-bold text-slate-900 dark:text-white">
@@ -3178,7 +3177,7 @@ export default function App() {
                         onClick={() => setNetworkZone(z.id)}
                         className={
                           networkZone === z.id
-                            ? 'px-3 py-1.5 rounded-lg text-xs font-bold bg-orange-600 text-white shadow-sm'
+                            ? 'px-3 py-1.5 rounded-lg text-xs font-bold bg-sky-600 text-white shadow-sm'
                             : 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-[#11192E] text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700'
                         }
                       >
@@ -3243,7 +3242,7 @@ export default function App() {
                   <button
                     type="button"
                     onClick={() => navigateTo('contact', 'quote-form-card', null, true)}
-                    className="w-full bg-orange-600 hover:bg-orange-700 text-white font-bold text-sm py-3.5 rounded-lg transition-all"
+                    className="w-full bg-sky-600 hover:bg-sky-700 text-white font-bold text-sm py-3.5 rounded-lg transition-all"
                   >
                     Check Fleet Availability for Your Route
                   </button>
@@ -3281,7 +3280,7 @@ export default function App() {
             <div className="bg-[#F4F6F9] dark:bg-[#0B1120] border-b border-slate-200 dark:border-slate-800 py-10 sm:py-12 px-4 text-center">
               <div className="max-w-3xl mx-auto">
                 <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0B2C52] dark:text-white tracking-tight">
-                  We Want to Hear <span className="text-[#1D5B96] dark:text-orange-400">From You!</span>
+                  We Want to Hear <span className="text-[#1D5B96] dark:text-sky-400">From You!</span>
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
                   Need additional fleet details or have a shipment requirement across any of India’s
@@ -3313,7 +3312,7 @@ export default function App() {
                           <strong className="text-[#0B2C52] dark:text-white">Mail:</strong>{' '}
                           <a
                             href="mailto:dispatch@sankalpfreightways.in"
-                            className="text-[#1D5B96] dark:text-orange-400 font-bold hover:underline"
+                            className="text-[#1D5B96] dark:text-sky-400 font-bold hover:underline"
                           >
                             dispatch@sankalpfreightways.in
                           </a>
@@ -3322,7 +3321,7 @@ export default function App() {
                           <strong className="text-[#0B2C52] dark:text-white">Phone:</strong>{' '}
                           <a
                             href="tel:+91XXXXXXXXXX"
-                            className="text-[#1D5B96] dark:text-orange-400 font-bold hover:underline"
+                            className="text-[#1D5B96] dark:text-sky-400 font-bold hover:underline"
                           >
                             +91 XXXXX XXXXX
                           </a>
@@ -3378,10 +3377,10 @@ export default function App() {
               </div>
             </div>
 
-            {/* 4. Full-Width Deep Navy Contact Form Section */}
+            {/* 4. Full-Width Gradient Contact Form Section */}
             <div
               id="quote-form-card"
-              className="bg-[#09325C] dark:bg-[#081224] text-white py-16 sm:py-20"
+              className="bg-gradient-to-br from-[#16497A] via-[#1D5B96] to-[#0E3A66] dark:from-[#0B172A] dark:via-[#122645] dark:to-[#081224] text-white py-16 sm:py-20"
             >
               <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="text-center mb-10">
@@ -3397,7 +3396,7 @@ export default function App() {
                 {selectedFleetBanner && !submittedRef && (
                   <div className="mb-6 p-3.5 rounded-md bg-white/10 border border-white/25 flex flex-wrap items-center justify-between gap-3">
                     <div className="flex items-center gap-2.5">
-                      <Truck className="w-4 h-4 text-orange-400 shrink-0" />
+                      <Truck className="w-4 h-4 text-sky-400 shrink-0" />
                       <span className="text-xs sm:text-sm font-extrabold text-white">
                         Selected Fleet: {selectedFleetBanner}
                       </span>
@@ -3407,7 +3406,7 @@ export default function App() {
                       onClick={goBack}
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-[#09325C] bg-white px-3 py-1.5 rounded"
                     >
-                      <ArrowLeft className="w-3.5 h-3.5 text-orange-600" />
+                      <ArrowLeft className="w-3.5 h-3.5 text-sky-600" />
                       <span>Back</span>
                     </button>
                   </div>
@@ -3487,20 +3486,30 @@ export default function App() {
                           <option value="Pharmaceuticals & Healthcare">
                             Pharmaceuticals &amp; Healthcare
                           </option>
-                          <option value="Manufacturing & Industrial Goods">
-                            Manufacturing &amp; Industrial Goods
+                          <option value="Manufacturing & Heavy Engineering">
+                            Manufacturing &amp; Heavy Engineering
                           </option>
-                          <option value="Heavy Machinery & Steel (Up to 70T)">
-                            Heavy Machinery &amp; Steel (Up to 70T)
-                          </option>
-                          <option value="Automotive & Engineering Parts">
-                            Automotive &amp; Engineering Parts
+                          <option value="Automotive & Ancillaries">
+                            Automotive &amp; Ancillaries
                           </option>
                           <option value="Chemicals, Polymers & Packaging">
                             Chemicals, Polymers &amp; Packaging
                           </option>
-                          <option value="FMCG & Bulk Distribution">
-                            FMCG &amp; Bulk Distribution
+                          <option value="FMCG & Consumer Goods">FMCG &amp; Consumer Goods</option>
+                          <option value="Electricals, Solar & Infra">
+                            Electricals, Solar &amp; Infra
+                          </option>
+                          <option value="Textiles, Yarn & Garments">
+                            Textiles, Yarn &amp; Garments
+                          </option>
+                          <option value="Metals, Aluminium & Pipes">
+                            Metals, Aluminium &amp; Pipes
+                          </option>
+                          <option value="Paper, Printing & Cartons">
+                            Paper, Printing &amp; Cartons
+                          </option>
+                          <option value="Agro-Processing & Fertilizers">
+                            Agro-Processing &amp; Fertilizers
                           </option>
                         </select>
                       </div>
@@ -3529,7 +3538,7 @@ export default function App() {
                           htmlFor="drop-city"
                           className="block text-xs font-bold text-white mb-1.5"
                         >
-                          Destination City &amp; State <span className="text-rose-400">*</span>
+                          Delivery City &amp; State <span className="text-rose-400">*</span>
                         </label>
                         <input
                           type="text"
@@ -3537,7 +3546,7 @@ export default function App() {
                           required
                           value={dropCity}
                           onChange={(e) => setDropCity(e.target.value)}
-                          placeholder="e.g. Hyderabad / Baddi / Mumbai"
+                          placeholder="e.g. Baddi, Himachal Pradesh"
                           className="w-full px-4 py-3 rounded-sm bg-white text-slate-900 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-[#38BDF8]"
                         />
                       </div>
@@ -3548,7 +3557,7 @@ export default function App() {
                         htmlFor="fleet-type-select"
                         className="block text-xs font-bold text-white mb-1.5"
                       >
-                        Vehicle Size &amp; Load Capacity (6ft – 48ft | 0 – 70 Tons)
+                        Required Vehicle Length &amp; Tonnage <span className="text-rose-400">*</span>
                       </label>
                       <select
                         id="fleet-type-select"
@@ -3576,292 +3585,244 @@ export default function App() {
                         htmlFor="cargo-notes"
                         className="block text-xs font-bold text-white mb-1.5"
                       >
-                        Message / Cargo Notes
+                        Cargo Weight, Packaging &amp; Gate-In Schedule
                       </label>
                       <textarea
                         id="cargo-notes"
                         rows={4}
                         value={cargoNotes}
                         onChange={(e) => setCargoNotes(e.target.value)}
-                        placeholder="Exact weight (0–70 tons), loading date, or number of trucks required..."
+                        placeholder="Share approximate weight (0–70 tons), loading date, or special pharma/ODC requirements..."
                         className="w-full px-4 py-3 rounded-sm bg-white text-slate-900 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-[#38BDF8]"
                       />
                     </div>
 
-                    <button
-                      type="submit"
-                      className="w-full bg-[#1D5B96] hover:bg-[#16497A] text-white font-bold py-4 rounded-sm shadow-lg transition-all flex items-center justify-center gap-2 text-sm sm:text-base border border-white/15 cursor-pointer"
-                    >
-                      <span>Send Message</span>
-                      <Send className="w-4 h-4" />
-                    </button>
+                    <div className="pt-2 text-center">
+                      <button
+                        type="submit"
+                        className="inline-flex items-center justify-center gap-2.5 bg-sky-500 hover:bg-sky-600 text-white font-extrabold text-sm sm:text-base px-10 py-4 rounded-md shadow-lg transition-all cursor-pointer touch-manipulation"
+                      >
+                        <Send className="w-4 h-4" />
+                        <span>Submit Fleet Enquiry</span>
+                      </button>
+                    </div>
                   </form>
                 ) : (
-                  <div className="p-8 rounded-lg bg-white text-slate-900 text-center space-y-3 shadow-xl">
-                    <CheckCircle className="w-10 h-10 text-emerald-600 mx-auto" />
-                    <h3 className="text-xl font-extrabold text-[#0B2C52]">
+                  <div className="bg-white/10 border border-emerald-400/40 rounded-xl p-8 text-center space-y-4">
+                    <div className="w-16 h-16 rounded-full bg-emerald-500/20 border border-emerald-400/40 flex items-center justify-center mx-auto">
+                      <CheckCircle className="w-9 h-9 text-emerald-400" />
+                    </div>
+                    <h3 className="text-2xl font-extrabold text-white">
                       Fleet Enquiry Received!
                     </h3>
-                    <p className="text-sm text-slate-600 max-w-xl mx-auto">
-                      Reference ID: <strong>{submittedRef.refId}</strong> — Thank you,{' '}
-                      <strong>{submittedRef.name}</strong> ({submittedRef.company}). Our dispatch
-                      desk is verifying{' '}
-                      <strong className="text-[#1D5B96]">{submittedRef.fleetType}</strong>{' '}
-                      availability for{' '}
-                      <strong>
-                        {submittedRef.pickup} → {submittedRef.drop}
-                      </strong>
+                    <p className="text-sm text-slate-200 max-w-xl mx-auto">
+                      Thank you, <strong className="text-white">{submittedRef.name}</strong> (
+                      {submittedRef.company}). Our 24/7 Pan-India Dispatch Desk has logged your
+                      request under reference{' '}
+                      <span className="font-mono font-bold text-sky-400">
+                        {submittedRef.refId}
+                      </span>
                       .
                     </p>
-                    <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
-                      <a
-                        href="tel:+91XXXXXXXXXX"
-                        className="inline-flex items-center gap-2 bg-orange-600 hover:bg-orange-700 text-white text-xs font-bold px-5 py-2.5 rounded-md"
-                      >
-                        <PhoneCall className="w-3.5 h-3.5" />
-                        <span>Call Dispatch Now (+91 XXXXX XXXXX)</span>
-                      </a>
+                    <div className="inline-block text-left bg-[#07111F]/70 border border-white/15 rounded-lg p-4 text-xs text-slate-200 space-y-1">
+                      <p>
+                        <strong>Route:</strong> {submittedRef.pickup} → {submittedRef.drop}
+                      </p>
+                      <p>
+                        <strong>Selected Fleet:</strong> {submittedRef.fleetType}
+                      </p>
+                    </div>
+                    <div className="pt-2">
                       <button
                         type="button"
                         onClick={resetQuoteForm}
-                        className="text-xs font-bold text-[#1D5B96] hover:underline px-3 py-2"
+                        className="inline-flex items-center gap-2 bg-sky-500 hover:bg-sky-600 text-white font-bold text-sm px-6 py-3 rounded-md transition-all"
                       >
-                        Submit Another Enquiry
+                        <span>Submit Another Enquiry</span>
                       </button>
                     </div>
                   </div>
                 )}
               </div>
             </div>
-
-            {/* 5. Bottom White Callout Strip */}
-            <div className="bg-white dark:bg-[#0B1120] py-8 px-4 text-center border-b border-slate-200 dark:border-slate-800">
-              <p className="text-sm sm:text-base font-bold tracking-wide text-slate-800 dark:text-slate-200 uppercase">
-                CALL SANKALP FREIGHTWAYS TODAY ON{' '}
-                <a
-                  href="tel:+91XXXXXXXXXX"
-                  className="text-[#1D5B96] dark:text-orange-400 font-extrabold hover:underline"
-                >
-                  +91 XXXXX XXXXX
-                </a>{' '}
-                AND LET US TAKE CARE OF YOUR FREIGHT.
-              </p>
-            </div>
           </section>
         )}
       </main>
 
       {/* ===================================================================== */}
-      {/* FULL 4-COLUMN CORPORATE FOOTER (ALL 6 PAGES LINKED)                   */}
+      {/* ENTERPRISE CORPORATE FOOTER                                           */}
       {/* ===================================================================== */}
-      <footer className="bg-[#0B1120] border-t border-slate-800 text-slate-300 mt-auto">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10">
-            <div className="lg:col-span-4 space-y-4">
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-lg bg-orange-600 flex items-center justify-center">
-                  <Truck className="w-5 h-5 text-white" />
+      <footer className="bg-[#0B1120] text-slate-300 border-t border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className="space-y-3">
+              <div className="flex items-center gap-2.5">
+                <div className="w-8 h-8 rounded-lg bg-sky-500 flex items-center justify-center text-white">
+                  <Truck className="w-4 h-4" />
                 </div>
-                <div>
-                  <span className="text-lg font-extrabold tracking-tight text-white block leading-none">
-                    SANKALP <span className="text-orange-500">FREIGHTWAYS</span>
-                  </span>
-                  <span className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                    Pan-India Road Logistics
-                  </span>
-                </div>
+                <span className="text-base font-extrabold text-white tracking-tight">
+                  SANKALP <span className="text-sky-400">FREIGHTWAYS</span>
+                </span>
               </div>
-              <p className="text-sm text-slate-400 leading-relaxed">
-                8 years of road logistics expertise serving 1,400+ manufacturing and pharmaceutical
-                clients across all Indian states with 6ft to 48ft fleets (0–70 tons capacity).
+              <p className="text-xs text-slate-400 leading-relaxed">
+                8 years of dedicated Pan-India road logistics for Manufacturing, Pharmaceuticals,
+                and Heavy Industrial Cargo (6ft–48ft | 0–70 Tons) across all 28 states &amp;
+                districts.
               </p>
             </div>
 
-            <div className="lg:col-span-3 space-y-3">
-              <h4 className="text-xs font-bold uppercase tracking-widest text-white">Pages</h4>
-              <ul className="space-y-2.5 text-sm text-slate-400">
-                {VALID_PAGES.map((p, idx) => (
-                  <li key={p}>
+            <div>
+              <h4 className="text-xs font-extrabold uppercase tracking-wider text-white mb-3">
+                Quick Navigation
+              </h4>
+              <ul className="space-y-2 text-xs">
+                {VALID_PAGES.map((pageId) => (
+                  <li key={pageId}>
                     <button
                       type="button"
-                      onClick={() => navigateTo(p)}
-                      className="hover:text-orange-400 transition-colors"
+                      onClick={() => navigateTo(pageId)}
+                      className="hover:text-sky-400 transition-colors"
                     >
-                      {idx + 1}. {PAGE_LABELS[p]}
+                      {PAGE_LABELS[pageId]}
                     </button>
                   </li>
                 ))}
               </ul>
             </div>
 
-            <div className="lg:col-span-2 space-y-3">
-              <h4 className="text-xs font-bold uppercase tracking-widest text-white">
-                Fleet Range
+            <div>
+              <h4 className="text-xs font-extrabold uppercase tracking-wider text-white mb-3">
+                Fleet &amp; Sectors
               </h4>
-              <ul className="space-y-2.5 text-sm text-slate-400">
-                <li>
-                  <button
-                    type="button"
-                    onClick={() => navigateTo('fleet')}
-                    className="hover:text-orange-400 transition-colors text-left"
-                  >
-                    6ft – 14ft LCV (0–5T)
-                  </button>
+              <ul className="space-y-2 text-xs text-slate-400">
+                <li className="flex items-center gap-2">
+                  <Briefcase className="w-3.5 h-3.5 text-sky-400 shrink-0" />
+                  <span>1,400+ Active B2B Clients</span>
                 </li>
-                <li>
-                  <button
-                    type="button"
-                    onClick={() => navigateTo('fleet')}
-                    className="hover:text-orange-400 transition-colors text-left"
-                  >
-                    17ft – 32ft Containers
-                  </button>
+                <li className="flex items-center gap-2">
+                  <Zap className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                  <span>6ft – 48ft Vehicles (0 – 70 Tons)</span>
                 </li>
-                <li>
-                  <button
-                    type="button"
-                    onClick={() => navigateTo('fleet')}
-                    className="hover:text-orange-400 transition-colors text-left"
-                  >
-                    Multi-Axle Open Body
-                  </button>
-                </li>
-                <li>
-                  <button
-                    type="button"
-                    onClick={() => navigateTo('fleet')}
-                    className="hover:text-orange-400 transition-colors text-left"
-                  >
-                    48ft Trailers (Up to 70T)
-                  </button>
+                <li className="flex items-center gap-2">
+                  <ShieldCheck className="w-3.5 h-3.5 text-sky-400 shrink-0" />
+                  <span>Sanitized Pharma Containers</span>
                 </li>
               </ul>
             </div>
 
-            <div className="lg:col-span-3 space-y-3">
-              <h4 className="text-xs font-bold uppercase tracking-widest text-white">
-                Contact &amp; Dispatch
+            <div>
+              <h4 className="text-xs font-extrabold uppercase tracking-wider text-white mb-3">
+                Dispatch Contact
               </h4>
-              <ul className="space-y-3 text-sm text-slate-400">
-                <li className="flex items-start gap-2.5">
-                  <MapPin className="w-4 h-4 text-orange-500 shrink-0 mt-1" />
+              <ul className="space-y-2 text-xs">
+                <li className="flex items-center gap-2">
+                  <MapPin className="w-3.5 h-3.5 text-sky-400 shrink-0" />
                   <span>Bangalore, Karnataka — 560001</span>
                 </li>
-                <li className="flex items-center gap-2.5">
-                  <PhoneCall className="w-4 h-4 text-orange-500 shrink-0" />
-                  <a
-                    href="tel:+91XXXXXXXXXX"
-                    className="text-white font-semibold hover:text-orange-400 transition-colors"
-                  >
+                <li className="flex items-center gap-2">
+                  <Phone className="w-3.5 h-3.5 text-sky-400 shrink-0" />
+                  <a href="tel:+91XXXXXXXXXX" className="hover:text-white">
                     +91 XXXXX XXXXX
                   </a>
                 </li>
-                <li className="flex items-center gap-2.5">
-                  <Mail className="w-4 h-4 text-orange-500 shrink-0" />
-                  <a
-                    href="mailto:dispatch@sankalpfreightways.in"
-                    className="hover:text-orange-400 transition-colors"
-                  >
+                <li className="flex items-center gap-2">
+                  <Mail className="w-3.5 h-3.5 text-sky-400 shrink-0" />
+                  <a href="mailto:dispatch@sankalpfreightways.in" className="hover:text-white">
                     dispatch@sankalpfreightways.in
+                  </a>
+                </li>
+                <li className="flex items-center gap-2">
+                  <MessageCircle className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                  <a
+                    href="https://wa.me/910000000000"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-emerald-400"
+                  >
+                    24/7 WhatsApp Dispatch Desk
                   </a>
                 </li>
               </ul>
             </div>
           </div>
 
-          <div className="mt-12 pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-            <p className="text-center sm:text-left">
-              @SANKALP FREIGHTWAYS . All rights reserved.
+          <div className="mt-10 pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+            <p>© {new Date().getFullYear()} Sankalp Freightways. All Rights Reserved.</p>
+            <div className="flex items-center gap-4">
               <button
                 type="button"
                 onClick={() => setLegalModalType('privacy')}
-                className="text-slate-300 hover:text-orange-400 no-underline ml-1.5 transition-colors"
+                className="hover:text-slate-300 transition-colors"
               >
-                Privacy Policy.
+                Privacy Policy
               </button>
               <button
                 type="button"
                 onClick={() => setLegalModalType('terms')}
-                className="text-slate-300 hover:text-orange-400 no-underline ml-1.5 transition-colors"
+                className="hover:text-slate-300 transition-colors"
               >
-                Terms &amp; Conditions.
+                Terms of Service
               </button>
-            </p>
-            <p className="text-slate-500">
-              Pan-India Road Transport • Manufacturing &amp; Pharma Fleet Specialists
-            </p>
+            </div>
           </div>
         </div>
       </footer>
 
-      {/* LEGAL MODAL */}
+      {/* ===================================================================== */}
+      {/* LEGAL MODAL (PRIVACY / TERMS)                                         */}
+      {/* ===================================================================== */}
       {legalModalType && (
         <div
-          className="fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4"
-          onClick={(e) => {
-            if (e.target === e.currentTarget) setLegalModalType(null);
-          }}
+          className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4"
+          role="dialog"
+          aria-modal="true"
         >
-          <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-700 rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl max-h-[85vh] flex flex-col">
-            <div className="flex items-center justify-between pb-4 border-b border-slate-200 dark:border-slate-800">
-              <h3 className="text-xl font-extrabold text-slate-900 dark:text-white">
-                {legalModalType === 'privacy'
-                  ? 'Privacy Policy — Sankalp Freightways'
-                  : 'Terms & Conditions — Sankalp Freightways'}
+          <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 rounded-2xl max-w-lg w-full p-6 shadow-2xl space-y-4">
+            <div className="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3">
+              <h3 className="text-lg font-extrabold text-slate-900 dark:text-white">
+                {legalModalType === 'privacy' ? 'Privacy Policy' : 'Terms of Service'}
               </h3>
               <button
                 type="button"
                 onClick={() => setLegalModalType(null)}
-                aria-label="Close Modal"
-                className="p-2 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-[#070B14] dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 transition-colors"
+                aria-label="Close modal"
+                className="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800"
               >
                 <X className="w-5 h-5" />
               </button>
             </div>
-            <div className="py-5 overflow-y-auto space-y-4 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            <div className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 space-y-2.5 leading-relaxed">
               {legalModalType === 'privacy' ? (
                 <>
                   <p>
-                    <strong className="text-slate-900 dark:text-white">
-                      1. Information We Collect:
-                    </strong>{' '}
-                    Sankalp Freightways collects business contact details including your name,
-                    company/plant name, phone/WhatsApp number, pickup/destination states, and cargo
-                    specifications strictly to coordinate road fleet placement across India.
+                    Sankalp Freightways collects enquiry details solely to coordinate commercial
+                    vehicle placement, route planning, and E-Way Bill / LR documentation across
+                    India.
                   </p>
                   <p>
-                    <strong className="text-slate-900 dark:text-white">
-                      2. How We Use Your Information:
-                    </strong>{' '}
-                    Your enquiry data is used solely for vehicle allocation (6ft–48ft), route
-                    verification, dispatch communication, and Proof of Delivery (POD) documentation.
+                    Client contact and consignment data are never sold or shared with unrelated third
+                    parties.
                   </p>
                 </>
               ) : (
                 <>
                   <p>
-                    <strong className="text-slate-900 dark:text-white">
-                      1. Scope of Road Transport Services:
-                    </strong>{' '}
-                    Sankalp Freightways provides commercial road fleet placement (6ft to 48ft
-                    vehicles, 0 to 70 tons capacity) for manufacturing, pharmaceutical, and
-                    industrial cargo across road-connected states in India.
+                    All Pan-India road transport bookings are subject to standard Motor Transport
+                    consignment terms, valid E-Way Bill / GST invoice availability, and statutory
+                    axle-load limits (0 – 70 Tons).
                   </p>
                   <p>
-                    <strong className="text-slate-900 dark:text-white">
-                      2. Statutory Cargo Documentation:
-                    </strong>{' '}
-                    Consignors must provide valid GST invoices, E-Way Bills, and applicable permits
-                    prior to vehicle dispatch from the loading gate.
+                    Dedicated monthly contract and spot FTL rates are confirmed in writing by the
+                    Sankalp Freightways Dispatch Desk.
                   </p>
                 </>
               )}
             </div>
-            <div className="pt-4 border-t border-slate-200 dark:border-slate-800 flex justify-end">
+            <div className="pt-2 text-right">
               <button
                 type="button"
                 onClick={() => setLegalModalType(null)}
-                className="bg-orange-600 hover:bg-orange-700 text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-lg transition-all"
+                className="bg-[#1D5B96] hover:bg-[#16497A] text-white font-bold text-xs px-5 py-2.5 rounded-lg"
               >
                 Close
               </button>
@@ -3870,13 +3831,15 @@ export default function App() {
         </div>
       )}
 
-      {/* FLOATING BACK-TO-TOP BUTTON */}
+      {/* ===================================================================== */}
+      {/* FLOATING BACK TO TOP BUTTON                                           */}
+      {/* ===================================================================== */}
       {showBackToTop && (
         <button
           type="button"
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          aria-label="Back to Top"
-          className="fixed bottom-6 right-6 z-40 p-3.5 rounded-full bg-orange-600 hover:bg-orange-700 text-white shadow-xl transition-all hover:scale-105"
+          aria-label="Back to top"
+          className="fixed bottom-6 right-6 z-40 p-3 rounded-full bg-sky-500 hover:bg-sky-600 text-white shadow-lg transition-all cursor-pointer touch-manipulation"
         >
           <ArrowUp className="w-5 h-5" />
         </button>
@@ -3884,480 +3847,3 @@ export default function App() {
     </div>
   );
 }
-=======
-import { useState } from 'react';
-import { ArrowRight, Menu, X } from 'lucide-react';
-import ContactDispatchSection from './components/ContactDispatchSection';
-import FaqSection from './components/FaqSection';
-import FleetSection from './components/FleetSection';
-import IndiaConnectivityMap from './components/IndiaConnectivityMap';
-import ResilientImage from './components/ResilientImage';
-import { SECTOR_CAPABILITIES } from './data/logisticsData';
-
-const CLIENT_CASE_STUDIES = [
-  {
-    client: 'MedAxis Formulations Ltd.',
-    corridor: 'Baddi, Himachal Pradesh to Hyderabad & Bengaluru',
-    fleetUsed: '32ft GDP Refrigerated Containers · 16 Tons',
-    outcome:
-      'Maintained uninterrupted 2°C–8°C thermal compliance across 420+ interstate dispatches over 36 months with zero temperature excursions.',
-  },
-  {
-    client: 'Vardhman Precision Forgings Pvt. Ltd.',
-    corridor: 'Pune Chakan, Maharashtra to Chennai & Jamshedpur',
-    fleetUsed: '48ft Multi-Axle Flatbed Trailers · 58 Tons',
-    outcome:
-      'Executed multi-state plant machinery and CNC press transfers across 1,850 km highway corridors with scheduled gate-to-bay crane coordination.',
-  },
-  {
-    client: 'Navkar API & Intermediates',
-    corridor: 'Ankleshwar, Gujarat to Visakhapatnam & Sikkim',
-    fleetUsed: '14ft Feeders & 32ft SXL Closed Containers',
-    outcome:
-      'Unified short-haul feeder pickups and long-haul interstate line-haul under a single dispatch desk serving 14 regional pharma depots.',
-  },
-];
-
-export default function App() {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [preselectedOriginState, setPreselectedOriginState] = useState('');
-  const [preselectedVehicleLength, setPreselectedVehicleLength] = useState('');
-
-  const scrollToContact = (originState?: string, vehicleLength?: string) => {
-    if (originState) setPreselectedOriginState(originState);
-    if (vehicleLength) setPreselectedVehicleLength(vehicleLength);
-    setMobileMenuOpen(false);
-    const el = document.getElementById('contact');
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
-  return (
-    <div className="min-h-screen bg-slate-50 text-slate-900">
-      {/* Top Bar Contract: 3 clean zones separated by gap-8 */}
-      <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-sm">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-8 px-6 py-4 lg:px-8">
-          {/* Zone 1: Single-line Brand Wordmark */}
-          <a
-            href="#top"
-            className="whitespace-nowrap shrink-0 font-display text-lg font-bold tracking-tight text-slate-900"
-          >
-            Sankalp Freightways
-          </a>
-
-          {/* Zone 2: 5 concise single-line text nav links */}
-          <nav
-            aria-label="Primary navigation"
-            className="hidden items-center gap-7 text-sm font-medium text-slate-600 md:flex"
-          >
-            <a
-              href="#fleet"
-              className="whitespace-nowrap shrink-0 transition-colors hover:text-slate-900 hover:underline hover:underline-offset-4"
-            >
-              Fleet
-            </a>
-            <a
-              href="#sectors"
-              className="whitespace-nowrap shrink-0 transition-colors hover:text-slate-900 hover:underline hover:underline-offset-4"
-            >
-              Sectors
-            </a>
-            <a
-              href="#network"
-              className="whitespace-nowrap shrink-0 transition-colors hover:text-slate-900 hover:underline hover:underline-offset-4"
-            >
-              India Network
-            </a>
-            <a
-              href="#track-record"
-              className="whitespace-nowrap shrink-0 transition-colors hover:text-slate-900 hover:underline hover:underline-offset-4"
-            >
-              Track Record
-            </a>
-            <a
-              href="#contact"
-              className="whitespace-nowrap shrink-0 transition-colors hover:text-slate-900 hover:underline hover:underline-offset-4"
-            >
-              Contact
-            </a>
-          </nav>
-
-          {/* Zone 3: 1 primary action + mobile menu trigger */}
-          <div className="flex items-center gap-3 shrink-0">
-            <button
-              type="button"
-              onClick={() => scrollToContact()}
-              className="whitespace-nowrap shrink-0 rounded-lg bg-slate-900 px-4 py-2 text-xs font-semibold text-white transition-colors duration-150 hover:bg-sky-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700"
-            >
-              Request Fleet
-            </button>
-            <button
-              type="button"
-              onClick={() => setMobileMenuOpen((prev) => !prev)}
-              aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
-              aria-expanded={mobileMenuOpen}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 text-slate-700 md:hidden"
-            >
-              {mobileMenuOpen ? (
-                <X className="h-5 w-5" />
-              ) : (
-                <Menu className="h-5 w-5" />
-              )}
-            </button>
-          </div>
-        </div>
-
-        {mobileMenuOpen && (
-          <nav
-            aria-label="Mobile navigation"
-            className="border-t border-slate-200 bg-white px-6 py-4 md:hidden"
-          >
-            <div className="flex flex-col gap-3 text-sm font-medium text-slate-700">
-              <a
-                href="#fleet"
-                onClick={() => setMobileMenuOpen(false)}
-                className="py-1.5 hover:text-slate-900"
-              >
-                Fleet
-              </a>
-              <a
-                href="#sectors"
-                onClick={() => setMobileMenuOpen(false)}
-                className="py-1.5 hover:text-slate-900"
-              >
-                Sectors
-              </a>
-              <a
-                href="#network"
-                onClick={() => setMobileMenuOpen(false)}
-                className="py-1.5 hover:text-slate-900"
-              >
-                India Network
-              </a>
-              <a
-                href="#track-record"
-                onClick={() => setMobileMenuOpen(false)}
-                className="py-1.5 hover:text-slate-900"
-              >
-                Track Record
-              </a>
-              <a
-                href="#contact"
-                onClick={() => setMobileMenuOpen(false)}
-                className="py-1.5 hover:text-slate-900"
-              >
-                Contact
-              </a>
-            </div>
-          </nav>
-        )}
-      </header>
-
-      <main id="top">
-        {/* Hero Section: 2-Column Split + Full-Width KPI Strip */}
-        <section className="bg-white pt-10 pb-16 lg:pt-14 lg:pb-20">
-          <div className="mx-auto max-w-7xl px-6 lg:px-8">
-            <div className="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12">
-              <div className="flex flex-col justify-center lg:col-span-6">
-                <div className="flex flex-wrap items-center gap-2 font-mono text-xs text-slate-500">
-                  <span className="font-semibold text-sky-700">
-                    Manufacturing &amp; Pharma Road Logistics
-                  </span>
-                  <span aria-hidden="true">·</span>
-                  <span>28 States &amp; 8 Union Territories</span>
-                </div>
-
-                <h1
-                  className="mt-4 font-display font-bold tracking-tight text-slate-900"
-                  style={{
-                    fontSize: 'clamp(2.25rem, 4vw, 3.75rem)',
-                    lineHeight: 1.06,
-                    textWrap: 'balance',
-                  }}
-                >
-                  Pan-India road connectivity for manufacturing and pharma cargo.
-                </h1>
-
-                <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">
-                  From 6ft urban feeders to 32ft closed containers and 48ft heavy trailers carrying up to 70 tons, we move industrial machinery, raw materials, and temperature-sensitive pharmaceuticals to every Indian state by road.
-                </p>
-
-                <div className="mt-8 flex flex-wrap items-center gap-5">
-                  <button
-                    type="button"
-                    onClick={() => scrollToContact()}
-                    className="inline-flex items-center gap-2 rounded-lg bg-slate-900 px-6 py-3.5 text-sm font-semibold text-white transition-colors duration-150 hover:bg-sky-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700"
-                  >
-                    <span className="whitespace-nowrap">
-                      Schedule Dispatch Inquiry
-                    </span>
-                    <ArrowRight className="h-4 w-4 shrink-0" />
-                  </button>
-
-                  <a
-                    href="#network"
-                    className="whitespace-nowrap text-sm font-semibold text-slate-700 underline decoration-slate-300 underline-offset-4 transition-colors hover:text-slate-900 hover:decoration-slate-900"
-                  >
-                    Inspect India Connectivity Map
-                  </a>
-                </div>
-              </div>
-
-              <div className="lg:col-span-6">
-                <div className="relative h-full min-h-[320px] overflow-hidden rounded-xl border border-slate-200 bg-slate-900 lg:min-h-[460px]">
-                  <ResilientImage
-                    src="/src/assets/images/hero_freight_highway_1797397012720.jpg"
-                    alt="Heavy-duty multi-axle commercial container freight truck operating on an Indian national expressway at dawn"
-                    fallbackLabel="Pan-India Highway Freight Fleet"
-                    className="h-full w-full object-cover lg:h-full"
-                  />
-                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/90 via-slate-950/50 to-transparent p-6 text-white">
-                    <p className="font-mono text-xs text-sky-300">
-                      National Expressway Line-Haul
-                    </p>
-                    <p className="mt-1 text-sm font-medium text-slate-100">
-                      6ft – 32ft Closed Containers &amp; 48ft Heavy Trailers · Direct State-to-State Dispatch
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Full-Width 4-Column Proof & Capacity Strip */}
-            <div className="mt-12 rounded-xl border border-slate-200 bg-slate-50 p-6 sm:p-8">
-              <div className="grid grid-cols-2 gap-6 divide-y divide-slate-200 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
-                <div className="pt-2 sm:pt-0 lg:pr-6">
-                  <p className="font-mono text-2xl font-bold tracking-tight text-slate-900 tabular-nums sm:text-3xl">
-                    1,400+
-                  </p>
-                  <p className="mt-1 text-sm font-semibold text-slate-900">
-                    Existing Enterprise Clients
-                  </p>
-                  <p className="mt-0.5 text-xs text-slate-600">
-                    Manufacturing plants &amp; pharma shippers
-                  </p>
-                </div>
-
-                <div className="pt-2 sm:pt-0 lg:px-6">
-                  <p className="font-mono text-2xl font-bold tracking-tight text-slate-900 tabular-nums sm:text-3xl">
-                    8 Years
-                  </p>
-                  <p className="mt-1 text-sm font-semibold text-slate-900">
-                    Road Freight Expertise
-                  </p>
-                  <p className="mt-0.5 text-xs text-slate-600">
-                    Interstate corridor &amp; compliance operations
-                  </p>
-                </div>
-
-                <div className="pt-4 sm:pt-0 lg:px-6">
-                  <p className="font-mono text-2xl font-bold tracking-tight text-slate-900 tabular-nums sm:text-3xl">
-                    6ft – 48ft
-                  </p>
-                  <p className="mt-1 text-sm font-semibold text-slate-900">
-                    Vehicle Length Range
-                  </p>
-                  <p className="mt-0.5 text-xs text-slate-600">
-                    6ft – 32ft containers &amp; 48ft trailers
-                  </p>
-                </div>
-
-                <div className="pt-4 sm:pt-0 lg:pl-6">
-                  <p className="font-mono text-2xl font-bold tracking-tight text-slate-900 tabular-nums sm:text-3xl">
-                    0 – 70 Tons
-                  </p>
-                  <p className="mt-1 text-sm font-semibold text-slate-900">
-                    Certified Payload Capacity
-                  </p>
-                  <p className="mt-0.5 text-xs text-slate-600">
-                    Micro-batches to heavy multi-axle cargo
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Fleet Showcase (6ft-32ft, 48ft, 0-70 Tons) */}
-        <FleetSection
-          onSelectFleetForInquiry={(vehicleLength) =>
-            scrollToContact(undefined, vehicleLength)
-          }
-        />
-
-        {/* Manufacturing & Pharma Sector Capabilities */}
-        <section
-          id="sectors"
-          className="border-t border-slate-200 bg-white py-20 lg:py-24"
-        >
-          <div className="mx-auto max-w-7xl px-6 lg:px-8">
-            <div className="max-w-2xl">
-              <p className="font-mono text-xs uppercase tracking-wider text-sky-700">
-                Industry Focus
-              </p>
-              <h2
-                className="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl"
-                style={{ textWrap: 'balance' }}
-              >
-                Purpose-built road operations for manufacturing and pharma
-              </h2>
-              <p className="mt-3 text-base leading-relaxed text-slate-600">
-                Every lane is engineered around factory dock schedules, cleanroom protocols, and interstate border clearances across India.
-              </p>
-            </div>
-
-            <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
-              {SECTOR_CAPABILITIES.map((item) => (
-                <div
-                  key={item.index}
-                  className="flex flex-col justify-between rounded-xl border border-slate-200 bg-slate-50 p-6 sm:p-8"
-                >
-                  <div>
-                    <div className="flex items-center gap-2 font-mono text-xs text-slate-500">
-                      <span className="font-semibold text-sky-700">
-                        {item.index}
-                      </span>
-                      <span aria-hidden="true">·</span>
-                      <span>{item.sector}</span>
-                    </div>
-
-                    <h3 className="mt-3 text-xl font-bold tracking-tight text-slate-900">
-                      {item.headline}
-                    </h3>
-                    <p className="mt-2.5 text-sm leading-relaxed text-slate-600">
-                      {item.summary}
-                    </p>
-                  </div>
-
-                  <ul className="mt-6 space-y-2 border-t border-slate-200 pt-5 text-sm text-slate-700">
-                    {item.highlights.map((h) => (
-                      <li key={h} className="flex items-start gap-2.5">
-                        <span
-                          aria-hidden="true"
-                          className="mt-2 h-1 w-1 shrink-0 bg-slate-900"
-                        />
-                        <span>{h}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Interactive All-India Road Connectivity Map */}
-        <IndiaConnectivityMap
-          onSelectLaneForInquiry={(originState) =>
-            scrollToContact(originState, undefined)
-          }
-        />
-
-        {/* Track Record & Client Proof (Adjacent to Claims) */}
-        <section
-          id="track-record"
-          className="border-t border-slate-200 bg-slate-50 py-20 lg:py-24"
-        >
-          <div className="mx-auto max-w-7xl px-6 lg:px-8">
-            <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
-              <div className="max-w-2xl">
-                <p className="font-mono text-xs uppercase tracking-wider text-sky-700">
-                  Operational Track Record
-                </p>
-                <h2
-                  className="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl"
-                  style={{ textWrap: 'balance' }}
-                >
-                  Trusted by 1,400+ manufacturing and pharmaceutical enterprises
-                </h2>
-              </div>
-              <p className="font-mono text-xs text-slate-500">
-                8 Years Pan-India Road Execution · Zero Subcontract Blind Spots
-              </p>
-            </div>
-
-            <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-3">
-              {CLIENT_CASE_STUDIES.map((cs) => (
-                <article
-                  key={cs.client}
-                  className="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-6 sm:p-7"
-                >
-                  <div>
-                    <p className="font-mono text-xs text-sky-700">
-                      {cs.fleetUsed}
-                    </p>
-                    <h3 className="mt-3 text-lg font-bold tracking-tight text-slate-900">
-                      {cs.client}
-                    </h3>
-                    <p className="mt-1 text-xs font-medium text-slate-500">
-                      {cs.corridor}
-                    </p>
-                    <p className="mt-4 text-sm leading-relaxed text-slate-600">
-                      {cs.outcome}
-                    </p>
-                  </div>
-
-                  <div className="mt-6 border-t border-slate-100 pt-4">
-                    <button
-                      type="button"
-                      onClick={() => scrollToContact()}
-                      className="text-xs font-semibold text-slate-900 transition-colors hover:text-sky-700"
-                    >
-                      Inquire for similar lane coverage
-                    </button>
-                  </div>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Operational FAQ */}
-        <FaqSection onScrollToContact={() => scrollToContact()} />
-
-        {/* Contact & Dispatch Inquiry */}
-        <ContactDispatchSection
-          preselectedOriginState={preselectedOriginState}
-          preselectedVehicleLength={preselectedVehicleLength}
-        />
-      </main>
-
-      {/* Quiet Footer */}
-      <footer className="border-t border-slate-800 bg-slate-950 py-10 text-slate-400">
-        <div className="mx-auto flex max-w-7xl flex-col gap-6 px-6 sm:flex-row sm:items-center sm:justify-between lg:px-8">
-          <div>
-            <p className="font-display text-base font-bold text-white">
-              Sankalp Freightways
-            </p>
-            <p className="mt-1 text-xs text-slate-400">
-              All-India Manufacturing &amp; Pharmaceutical Road Logistics · Brand crest ready for official logo update
-            </p>
-          </div>
-
-          <div className="flex flex-wrap items-center gap-6 text-xs">
-            <a href="#fleet" className="hover:text-white">
-              Fleet (6ft–48ft)
-            </a>
-            <a href="#network" className="hover:text-white">
-              India Connectivity
-            </a>
-            <a href="#track-record" className="hover:text-white">
-              1,400+ Clients
-            </a>
-            <a href="#faq" className="hover:text-white">
-              FAQ
-            </a>
-            <a href="#contact" className="hover:text-white">
-              Dispatch Desk
-            </a>
-            <span className="text-slate-500">
-              © {new Date().getFullYear()} Sankalp Freightways
-            </span>
-          </div>
-        </div>
-      </footer>
-    </div>
-  );
-}
->>>>>>> origin/main
