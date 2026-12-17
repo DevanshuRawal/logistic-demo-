@@ -13,3 +13,38 @@
     font-family: 'Plus Jakarta Sans', sans-serif;
   }
 }
+
+@keyframes clientMarquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes clientMarqueeReverse {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-client-marquee {
+  display: flex;
+  width: max-content;
+  animation: clientMarquee 36s linear infinite;
+}
+
+.animate-client-marquee-reverse {
+  display: flex;
+  width: max-content;
+  animation: clientMarqueeReverse 40s linear infinite;
+}
+
+.marquee-wrapper:hover .animate-client-marquee,
+.marquee-wrapper:hover .animate-client-marquee-reverse {
+  animation-play-state: paused;
+}

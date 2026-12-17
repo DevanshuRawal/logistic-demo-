@@ -110,42 +110,92 @@ const CORPORATE_FEATURES = [
   },
 ];
 
+const ALL_PARTNER_COMPANIES = [
+  { name: 'TOSHIBA', sector: 'Electronics & Power' },
+  { name: "DR. REDDY'S", sector: 'Pharmaceuticals' },
+  { name: 'Pista House', sector: 'Food & Hospitality' },
+  { name: 'JSW STEELS', sector: 'Steel & Metals' },
+  { name: 'Spoonify Food Services', sector: 'Food Services' },
+  { name: 'Airmaster', sector: 'HVAC & Engineering' },
+  { name: 'VOLTAS', sector: 'Cooling & Appliances' },
+  { name: 'Sunshine Controls', sector: 'Industrial Controls' },
+  { name: 'MOBIS India Module', sector: 'Automotive' },
+  { name: 'Kaphafa', sector: 'Manufacturing' },
+  { name: 'Bunge', sector: 'Agro & Foods' },
+];
+
+const PARTNER_COMPANIES_ROW_1 = ALL_PARTNER_COMPANIES;
+const PARTNER_COMPANIES_ROW_2 = [
+  ...ALL_PARTNER_COMPANIES.slice(6),
+  ...ALL_PARTNER_COMPANIES.slice(0, 6),
+];
+
 const DISPATCH_STANDARDS = [
   {
     Icon: Clock,
+    step: '01',
+    tag: 'Shift-Aligned',
     title: 'Scheduled Gate-In Reporting',
     desc: 'Vehicles report strictly aligned to your plant shift timings so loading bays stay productive without production bottlenecks.',
-    iconBoxClass: 'bg-sky-500/15 border-sky-500/30 text-sky-500',
+    footerLabel: 'Zero Loading Delay',
+    actionLabel: 'Book Fleet',
+    targetPage: 'contact' as HomePageId,
+    focusQuote: true,
   },
   {
     Icon: ShieldAlert,
+    step: '02',
+    tag: 'Zero-Odor SOP',
     title: 'Sanitized Pharma-Ready Containers',
     desc: 'Every 14ft to 32ft closed container undergoes pre-trip floor inspection, moisture check, and odor clearance before factory placement.',
-    iconBoxClass: 'bg-sky-500/15 border-sky-500/30 text-sky-500',
+    footerLabel: 'Pharma Grade Sealed',
+    actionLabel: 'Pharma SOP',
+    targetPage: 'industries' as HomePageId,
+    focusQuote: false,
   },
   {
     Icon: Radar,
+    step: '03',
+    tag: 'Live Tracking',
     title: '24/7 Control Tower & GPS Updates',
     desc: 'Proactive transit milestone alerts from loading gate to destination unloading point across all 28 states and 8 union territories.',
-    iconBoxClass: 'bg-blue-500/15 border-blue-500/30 text-blue-500',
+    footerLabel: 'All 28 States & 8 UTs',
+    actionLabel: 'View Network',
+    targetPage: 'network' as HomePageId,
+    focusQuote: false,
   },
   {
     Icon: Layers,
+    step: '04',
+    tag: '0 – 70 Tons',
     title: 'Flexible 6ft to 48ft Multi-Fleet',
     desc: 'Scale seamlessly from small 6ft LCV drops up to 48ft heavy trailers hauling 70 tons under one unified dispatch desk.',
-    iconBoxClass: 'bg-purple-500/15 border-purple-500/30 text-purple-500',
+    footerLabel: '6ft – 48ft Fleet Range',
+    actionLabel: 'Explore Fleet',
+    targetPage: 'fleet' as HomePageId,
+    focusQuote: false,
   },
   {
     Icon: UserCheck,
+    step: '05',
+    tag: 'KYC Verified',
     title: 'KYC-Verified Highway Crew',
     desc: 'Experienced interstate drivers trained in pharma seal protocols, tarpaulin lashing, and heavy ODC highway safety.',
-    iconBoxClass: 'bg-amber-500/15 border-amber-500/30 text-amber-500',
+    footerLabel: '8+ Yrs Road Legacy',
+    actionLabel: 'About Us',
+    targetPage: 'about' as HomePageId,
+    focusQuote: false,
   },
   {
     Icon: FileSpreadsheet,
+    step: '06',
+    tag: 'Same-Day POD',
     title: 'Fast Digital & Hard-Copy POD',
     desc: 'Instant scanned Proof of Delivery upon consignee sign-off followed by clean physical docket submission for your ERP records.',
-    iconBoxClass: 'bg-cyan-500/15 border-cyan-500/30 text-cyan-500',
+    footerLabel: 'Instant ERP Ready',
+    actionLabel: 'Request Quote',
+    targetPage: 'contact' as HomePageId,
+    focusQuote: true,
   },
 ];
 
@@ -296,6 +346,75 @@ export default function HomePage({
                   {stat.value}
                 </p>
                 <p className="text-xs sm:text-sm text-slate-300 mt-1 font-medium">{stat.label}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {/* 3B. Trusted by 100+ Manufacturing, Pharma & Industrial Companies */}
+      <div className="py-8 sm:py-10 bg-[#F8FAFC] dark:bg-black border-b border-slate-200 dark:border-slate-800 overflow-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span className="inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-widest text-[#1D5B96] dark:text-sky-400">
+                <span className="w-2 h-2 rounded-full bg-sky-500 animate-pulse" />
+                On Time with Safety.
+              </span>
+              <h2 className="text-xl sm:text-2xl font-extrabold text-[#0B2C52] dark:text-white mt-1">
+                100+ Companies Trust on the Shipment.
+              </h2>
+            </div>
+            <button
+              type="button"
+              onClick={() => navigateTo('about')}
+              className="inline-flex items-center gap-2 self-start sm:self-auto px-4 py-2 rounded-full bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-700 text-xs font-bold text-[#1D5B96] dark:text-sky-400 hover:border-[#1D5B96] dark:hover:border-sky-400 shadow-sm transition-all cursor-pointer"
+            >
+              <span>100+ Enterprise &amp; Plant Clients</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </button>
+          </div>
+        </div>
+
+        <div className="marquee-wrapper space-y-3.5 select-none">
+          <div className="animate-client-marquee gap-4 px-2">
+            {[...PARTNER_COMPANIES_ROW_1, ...PARTNER_COMPANIES_ROW_1].map((company, idx) => (
+              <div
+                key={`r1-${idx}-${company.name}`}
+                className="flex items-center gap-3 px-5 py-3 rounded-xl bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 shadow-sm shrink-0"
+              >
+                <div className="w-8 h-8 rounded-lg bg-[#1D5B96]/10 dark:bg-sky-500/15 text-[#1D5B96] dark:text-sky-400 flex items-center justify-center font-extrabold text-xs shrink-0">
+                  {company.name.slice(0, 2).toUpperCase()}
+                </div>
+                <div>
+                  <p className="text-xs sm:text-sm font-extrabold text-[#0B2C52] dark:text-white whitespace-nowrap">
+                    {company.name}
+                  </p>
+                  <p className="text-[10px] font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400">
+                    {company.sector}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="animate-client-marquee-reverse gap-4 px-2">
+            {[...PARTNER_COMPANIES_ROW_2, ...PARTNER_COMPANIES_ROW_2].map((company, idx) => (
+              <div
+                key={`r2-${idx}-${company.name}`}
+                className="flex items-center gap-3 px-5 py-3 rounded-xl bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 shadow-sm shrink-0"
+              >
+                <div className="w-8 h-8 rounded-lg bg-[#1D5B96]/10 dark:bg-sky-500/15 text-[#1D5B96] dark:text-sky-400 flex items-center justify-center font-extrabold text-xs shrink-0">
+                  {company.name.slice(0, 2).toUpperCase()}
+                </div>
+                <div>
+                  <p className="text-xs sm:text-sm font-extrabold text-[#0B2C52] dark:text-white whitespace-nowrap">
+                    {company.name}
+                  </p>
+                  <p className="text-[10px] font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400">
+                    {company.sector}
+                  </p>
+                </div>
               </div>
             ))}
           </div>
@@ -1030,37 +1149,70 @@ export default function HomePage({
       </div>
 
       {/* 10. Enterprise Dispatch Standards */}
-      <div className="py-11 sm:py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-slate-200 dark:border-slate-800">
-        <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-9">
-          <span className="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">
-            Enterprise Dispatch Standards
-          </span>
-          <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 dark:text-white mt-2">
-            Why 1,400+ Plants &amp; Pharma Companies Rely on Our Fleet
-          </h2>
-          <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 mt-3">
-            Built over 8 years to eliminate factory loading delays, protect sensitive
-            pharmaceutical cargo, and maintain uninterrupted interstate highway transit.
-          </p>
-        </div>
+      <div className="py-11 sm:py-14 bg-[#F8FAFC] dark:bg-black border-t border-slate-200 dark:border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-9">
+            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/25 text-[11px] font-extrabold uppercase tracking-widest text-[#1D5B96] dark:text-sky-400">
+              Enterprise Dispatch Standards
+            </span>
+            <h2 className="text-2xl sm:text-4xl font-extrabold text-[#0B2C52] dark:text-white mt-3">
+              Why 1,400+ Plants &amp; Pharma Companies{' '}
+              <span className="text-[#1D5B96] dark:text-sky-400">Rely on Our Fleet</span>
+            </h2>
+            <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 mt-3">
+              Built over 8 years to eliminate factory loading delays, protect sensitive
+              pharmaceutical cargo, and maintain uninterrupted interstate highway transit.
+            </p>
+          </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {DISPATCH_STANDARDS.map(({ Icon, title, desc, iconBoxClass }) => (
-            <div
-              key={title}
-              className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 rounded-2xl p-6"
-            >
-              <div
-                className={`w-11 h-11 rounded-xl border flex items-center justify-center mb-4 ${iconBoxClass}`}
-              >
-                <Icon className="w-5 h-5" />
-              </div>
-              <h3 className="text-base font-extrabold text-slate-900 dark:text-white">{title}</h3>
-              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">
-                {desc}
-              </p>
-            </div>
-          ))}
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {DISPATCH_STANDARDS.map(
+              ({ Icon, step, tag, title, desc, footerLabel, actionLabel, targetPage, focusQuote }) => (
+                <div
+                  key={title}
+                  className="group bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 border-t-4 border-t-[#1D5B96] dark:border-t-sky-500 rounded-xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between"
+                >
+                  <div>
+                    <div className="flex items-center justify-between mb-4">
+                      <div className="w-11 h-11 rounded-xl bg-[#1D5B96]/10 dark:bg-sky-500/15 border border-[#1D5B96]/20 dark:border-sky-500/30 text-[#1D5B96] dark:text-sky-400 flex items-center justify-center group-hover:bg-[#1D5B96] group-hover:text-white dark:group-hover:bg-sky-500 dark:group-hover:text-white transition-colors">
+                        <Icon className="w-5 h-5" />
+                      </div>
+                      <span className="inline-flex items-center gap-1.5 text-[11px] font-bold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800/80 text-slate-700 dark:text-sky-300 border border-slate-200 dark:border-slate-700">
+                        <span className="text-[#1D5B96] dark:text-sky-400 font-extrabold">
+                          {step}
+                        </span>
+                        <span>•</span>
+                        <span>{tag}</span>
+                      </span>
+                    </div>
+                    <h3 className="text-base sm:text-lg font-extrabold text-[#0B2C52] dark:text-white">
+                      {title}
+                    </h3>
+                    <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">
+                      {desc}
+                    </p>
+                  </div>
+                  <div className="mt-5 pt-4 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between">
+                    <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+                      {footerLabel}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        focusQuote
+                          ? navigateTo('contact', 'quote-form-card', null, true)
+                          : navigateTo(targetPage)
+                      }
+                      className="text-xs font-bold text-[#1D5B96] dark:text-sky-400 hover:underline inline-flex items-center gap-1 cursor-pointer"
+                    >
+                      <span>{actionLabel}</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </button>
+                  </div>
+                </div>
+              )
+            )}
+          </div>
         </div>
       </div>
 

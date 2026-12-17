@@ -657,20 +657,20 @@ export default function App() {
         <div className="bg-[#1D5B96] dark:bg-black border-b border-[#16497A] dark:border-slate-800">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex items-center justify-between h-20">
-              {/* Brand Logo Card */}
+              {/* Brand Logo */}
               <button
                 type="button"
                 onClick={() => navigateTo('home')}
-                className="flex items-center gap-3 bg-white dark:bg-[#11192E] px-3.5 sm:px-4 py-2.5 rounded-r-2xl rounded-l-lg shadow-sm text-left group focus:outline-none touch-manipulation"
+                className="flex items-center gap-3 py-2 text-left group focus:outline-none touch-manipulation"
               >
-                <div className="w-9 h-9 rounded-lg bg-[#1D5B96] dark:bg-sky-500 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                <div className="w-9 h-9 rounded-lg bg-sky-500 flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
                   <Truck className="w-5 h-5 text-white" />
                 </div>
                 <div>
-                  <span className="text-sm sm:text-lg font-extrabold tracking-tight text-[#1D5B96] dark:text-white block leading-none">
-                    SANKALP <span className="text-sky-600 dark:text-sky-500">FREIGHTWAYS</span>
+                  <span className="text-sm sm:text-lg font-extrabold tracking-tight text-white block leading-none">
+                    SANKALP <span className="text-sky-300 dark:text-sky-400">FREIGHTWAYS</span>
                   </span>
-                  <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400 mt-1 block">
+                  <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-white/80 dark:text-slate-400 mt-1 block">
                     Pan-India Road Logistics
                   </span>
                 </div>
@@ -876,31 +876,48 @@ export default function App() {
                     dependable vehicle placement wherever Indian highways reach.
                   </p>
 
-                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
-                    <div className="p-4 rounded-xl bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800">
-                      <p className="text-xl font-extrabold text-sky-500">8+ Yrs</p>
-                      <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
-                        Industry Expertise
-                      </p>
-                    </div>
-                    <div className="p-4 rounded-xl bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800">
-                      <p className="text-xl font-extrabold text-slate-900 dark:text-white">1,400+</p>
-                      <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
-                        Existing Clients
-                      </p>
-                    </div>
-                    <div className="p-4 rounded-xl bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800">
-                      <p className="text-xl font-extrabold text-sky-600 dark:text-sky-400">
-                        6ft–48ft
-                      </p>
-                      <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">Truck Sizes</p>
-                    </div>
-                    <div className="p-4 rounded-xl bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800">
-                      <p className="text-xl font-extrabold text-blue-600 dark:text-blue-400">0–70T</p>
-                      <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
-                        Load Capacity
-                      </p>
-                    </div>
+                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 pt-4">
+                    {[
+                      {
+                        Icon: Clock,
+                        value: '8+ Yrs',
+                        label: 'Industry Expertise',
+                        color: 'text-[#1D5B96] dark:text-sky-400',
+                      },
+                      {
+                        Icon: Briefcase,
+                        value: '1,400+',
+                        label: 'Existing Clients',
+                        color: 'text-[#0B2C52] dark:text-white',
+                      },
+                      {
+                        Icon: Truck,
+                        value: '6ft–48ft',
+                        label: 'Truck Sizes',
+                        color: 'text-sky-600 dark:text-sky-400',
+                      },
+                      {
+                        Icon: Scale,
+                        value: '0–70T',
+                        label: 'Load Capacity',
+                        color: 'text-blue-600 dark:text-blue-400',
+                      },
+                    ].map(({ Icon, value, label, color }) => (
+                      <div
+                        key={label}
+                        className="group w-28 h-28 sm:w-[126px] sm:h-[126px] mx-auto rounded-full p-2.5 bg-gradient-to-br from-white via-white to-sky-50 dark:from-[#11192E] dark:via-[#11192E] dark:to-[#0A1020] border-2 border-[#1D5B96]/35 dark:border-sky-400/40 ring-4 ring-[#1D5B96]/10 dark:ring-sky-500/15 shadow-md hover:shadow-xl hover:-translate-y-1 hover:border-[#1D5B96] dark:hover:border-sky-400 transition-all duration-200 flex flex-col items-center justify-center text-center"
+                      >
+                        <div className="w-7 h-7 rounded-full bg-[#1D5B96]/10 dark:bg-sky-500/15 text-[#1D5B96] dark:text-sky-400 flex items-center justify-center mb-1.5 group-hover:bg-[#1D5B96] group-hover:text-white dark:group-hover:bg-sky-500 transition-colors">
+                          <Icon className="w-3.5 h-3.5" />
+                        </div>
+                        <p className={`text-lg sm:text-xl font-extrabold leading-none ${color}`}>
+                          {value}
+                        </p>
+                        <p className="text-[11px] font-semibold text-slate-600 dark:text-slate-300 mt-1.5 leading-tight px-1">
+                          {label}
+                        </p>
+                      </div>
+                    ))}
                   </div>
                 </div>
 
@@ -946,40 +963,63 @@ export default function App() {
 
               {/* 1,400+ Client Portfolio Breakdown */}
               <div className="grid sm:grid-cols-3 gap-6 mb-10">
-                <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 border-t-4 border-t-sky-500 rounded-xl p-6">
-                  <span className="text-2xl font-extrabold text-sky-600 dark:text-sky-400">
-                    480+
-                  </span>
-                  <h3 className="text-base font-bold text-slate-900 dark:text-white mt-2">
-                    Pharmaceutical &amp; API Manufacturers
-                  </h3>
-                  <p className="text-xs text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">
-                    Formulation plants, bulk drug units, and healthcare distributors relying on our
-                    sealed 14ft–32ft closed containers.
-                  </p>
-                </div>
-                <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 border-t-4 border-t-sky-500 rounded-xl p-6">
-                  <span className="text-2xl font-extrabold text-sky-500">620+</span>
-                  <h3 className="text-base font-bold text-slate-900 dark:text-white mt-2">
-                    Manufacturing &amp; Engineering Units
-                  </h3>
-                  <p className="text-xs text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">
-                    Steel, auto-component, electrical, and heavy machinery manufacturers shipping up
-                    to 70 tons across Indian states.
-                  </p>
-                </div>
-                <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 border-t-4 border-t-blue-600 rounded-xl p-6">
-                  <span className="text-2xl font-extrabold text-blue-600 dark:text-blue-400">
-                    300+
-                  </span>
-                  <h3 className="text-base font-bold text-slate-900 dark:text-white mt-2">
-                    FMCG, Chemical &amp; Packaging Brands
-                  </h3>
-                  <p className="text-xs text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">
-                    Regional warehouses and C&amp;F networks scheduling daily 6ft–32ft point-to-point
-                    highway dispatches.
-                  </p>
-                </div>
+                {[
+                  {
+                    Icon: Pill,
+                    count: '480+',
+                    title: 'Pharmaceutical & API Manufacturers',
+                    desc: 'Formulation plants, bulk drug units, and healthcare distributors relying on our sealed 14ft–32ft closed containers.',
+                    footer: '14ft–32ft Closed Boxes',
+                  },
+                  {
+                    Icon: Factory,
+                    count: '620+',
+                    title: 'Manufacturing & Engineering Units',
+                    desc: 'Steel, auto-component, electrical, and heavy machinery manufacturers shipping up to 70 tons across Indian states.',
+                    footer: 'Up to 70 Tons Capacity',
+                  },
+                  {
+                    Icon: ShoppingBag,
+                    count: '300+',
+                    title: 'FMCG, Chemical & Packaging Brands',
+                    desc: 'Regional warehouses and C&F networks scheduling daily 6ft–32ft point-to-point highway dispatches.',
+                    footer: 'Direct Point-to-Point FTL',
+                  },
+                ].map(({ Icon, count, title, desc, footer }) => (
+                  <div
+                    key={title}
+                    className="group bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 border-t-4 border-t-[#1D5B96] dark:border-t-sky-500 rounded-xl p-6 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all flex flex-col justify-between"
+                  >
+                    <div>
+                      <div className="flex items-center justify-between">
+                        <span className="text-2xl font-extrabold text-[#1D5B96] dark:text-sky-400">
+                          {count}
+                        </span>
+                        <div className="w-9 h-9 rounded-lg bg-[#1D5B96]/10 dark:bg-sky-500/15 text-[#1D5B96] dark:text-sky-400 flex items-center justify-center">
+                          <Icon className="w-4 h-4" />
+                        </div>
+                      </div>
+                      <h3 className="text-base font-bold text-slate-900 dark:text-white mt-3">
+                        {title}
+                      </h3>
+                      <p className="text-xs text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">
+                        {desc}
+                      </p>
+                    </div>
+                    <div className="mt-5 pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between">
+                      <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                        {footer}
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => navigateTo('industries')}
+                        className="text-xs font-bold text-[#1D5B96] dark:text-sky-400 hover:underline inline-flex items-center gap-1 cursor-pointer"
+                      >
+                        Explore <ArrowRight className="w-3.5 h-3.5" />
+                      </button>
+                    </div>
+                  </div>
+                ))}
               </div>
 
               {/* Bottom CTA */}
@@ -1311,179 +1351,6 @@ export default function App() {
                       <ArrowRight className="w-4 h-4" />
                     </button>
                   </div>
-                </div>
-              </div>
-
-              {/* 6ft - 48ft Vehicle Length & Load Capacity Reference Chart */}
-              <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-8 shadow-sm">
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
-                  <div>
-                    <span className="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">
-                      6ft – 48ft Technical Chart
-                    </span>
-                    <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-1">
-                      Vehicle Length &amp; Load Capacity Guide (0 – 70 Tons)
-                    </h2>
-                  </div>
-                  <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
-                    All-India Road Permit Enabled
-                  </span>
-                </div>
-
-                <div className="overflow-x-auto">
-                  <table className="w-full text-left border-collapse text-xs sm:text-sm">
-                    <thead>
-                      <tr className="border-b border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400 uppercase text-[11px]">
-                        <th className="py-3 px-4 font-bold">Vehicle Category</th>
-                        <th className="py-3 px-4 font-bold">Deck Length</th>
-                        <th className="py-3 px-4 font-bold">Load Capacity</th>
-                        <th className="py-3 px-4 font-bold">Primary Cargo Use</th>
-                        <th className="py-3 px-4 font-bold text-right">Action</th>
-                      </tr>
-                    </thead>
-                    <tbody className="divide-y divide-slate-200 dark:divide-slate-800">
-                      <tr className="hover:bg-slate-50 dark:hover:bg-neutral-900/60">
-                        <td className="py-3.5 px-4 font-bold text-slate-900 dark:text-white">
-                          Mini Trucks / Pickup LCV
-                        </td>
-                        <td className="py-3.5 px-4 font-semibold text-sky-600 dark:text-sky-400">
-                          6ft – 10ft
-                        </td>
-                        <td className="py-3.5 px-4 font-semibold">0 – 2.5 Tons</td>
-                        <td className="py-3.5 px-4 text-slate-600 dark:text-slate-400">
-                          Pharma cartons, spare parts, local plant runs
-                        </td>
-                        <td className="py-3.5 px-4 text-right">
-                          <button
-                            type="button"
-                            onClick={() =>
-                              navigateTo(
-                                'contact',
-                                'quote-form-card',
-                                '6ft – 14ft LCV / Mini Truck (0 – 5 Tons)',
-                                true
-                              )
-                            }
-                            className="text-xs font-bold text-sky-600 dark:text-sky-400 hover:underline"
-                          >
-                            Book →
-                          </button>
-                        </td>
-                      </tr>
-                      <tr className="hover:bg-slate-50 dark:hover:bg-neutral-900/60">
-                        <td className="py-3.5 px-4 font-bold text-slate-900 dark:text-white">
-                          Medium LCV / Eicher
-                        </td>
-                        <td className="py-3.5 px-4 font-semibold text-sky-600 dark:text-sky-400">
-                          14ft – 17ft
-                        </td>
-                        <td className="py-3.5 px-4 font-semibold">3 – 7 Tons</td>
-                        <td className="py-3.5 px-4 text-slate-600 dark:text-slate-400">
-                          Regional distributor drops, packaged goods
-                        </td>
-                        <td className="py-3.5 px-4 text-right">
-                          <button
-                            type="button"
-                            onClick={() =>
-                              navigateTo(
-                                'contact',
-                                'quote-form-card',
-                                '6ft – 14ft LCV / Mini Truck (0 – 5 Tons)',
-                                true
-                              )
-                            }
-                            className="text-xs font-bold text-sky-600 dark:text-sky-400 hover:underline"
-                          >
-                            Book →
-                          </button>
-                        </td>
-                      </tr>
-                      <tr className="hover:bg-slate-50 dark:hover:bg-neutral-900/60">
-                        <td className="py-3.5 px-4 font-bold text-slate-900 dark:text-white">
-                          Closed Container (SXL / MXL)
-                        </td>
-                        <td className="py-3.5 px-4 font-semibold text-blue-600 dark:text-blue-400">
-                          20ft – 32ft
-                        </td>
-                        <td className="py-3.5 px-4 font-semibold">7 – 25 Tons</td>
-                        <td className="py-3.5 px-4 text-slate-600 dark:text-slate-400">
-                          Pharmaceutical formulations, APIs, FMCG, electronics
-                        </td>
-                        <td className="py-3.5 px-4 text-right">
-                          <button
-                            type="button"
-                            onClick={() =>
-                              navigateTo(
-                                'contact',
-                                'quote-form-card',
-                                '17ft – 32ft Closed Container (5 – 25 Tons)',
-                                true
-                              )
-                            }
-                            className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline"
-                          >
-                            Book →
-                          </button>
-                        </td>
-                      </tr>
-                      <tr className="hover:bg-slate-50 dark:hover:bg-neutral-900/60">
-                        <td className="py-3.5 px-4 font-bold text-slate-900 dark:text-white">
-                          Multi-Axle Open / Taurus
-                        </td>
-                        <td className="py-3.5 px-4 font-semibold text-sky-600 dark:text-sky-400">
-                          24ft – 32ft
-                        </td>
-                        <td className="py-3.5 px-4 font-semibold">16 – 40 Tons</td>
-                        <td className="py-3.5 px-4 text-slate-600 dark:text-slate-400">
-                          Industrial raw materials, chemical drums, bulk cargo
-                        </td>
-                        <td className="py-3.5 px-4 text-right">
-                          <button
-                            type="button"
-                            onClick={() =>
-                              navigateTo(
-                                'contact',
-                                'quote-form-card',
-                                '24ft – 32ft Multi-Axle Open Body (16 – 40 Tons)',
-                                true
-                              )
-                            }
-                            className="text-xs font-bold text-sky-600 dark:text-sky-400 hover:underline"
-                          >
-                            Book →
-                          </button>
-                        </td>
-                      </tr>
-                      <tr className="hover:bg-slate-50 dark:hover:bg-neutral-900/60">
-                        <td className="py-3.5 px-4 font-bold text-slate-900 dark:text-white">
-                          Heavy Flatbed &amp; Low-Bed Trailer
-                        </td>
-                        <td className="py-3.5 px-4 font-semibold text-purple-600 dark:text-purple-400">
-                          40ft – 48ft
-                        </td>
-                        <td className="py-3.5 px-4 font-semibold">25 – 70 Tons</td>
-                        <td className="py-3.5 px-4 text-slate-600 dark:text-slate-400">
-                          Heavy plant machinery, steel coils, transformers, ODC
-                        </td>
-                        <td className="py-3.5 px-4 text-right">
-                          <button
-                            type="button"
-                            onClick={() =>
-                              navigateTo(
-                                'contact',
-                                'quote-form-card',
-                                '32ft – 48ft Heavy Trailers & Multi-Axle (25 – 70 Tons)',
-                                true
-                              )
-                            }
-                            className="text-xs font-bold text-purple-600 dark:text-purple-400 hover:underline"
-                          >
-                            Book →
-                          </button>
-                        </td>
-                      </tr>
-                    </tbody>
-                  </table>
                 </div>
               </div>
             </div>
@@ -1934,69 +1801,6 @@ export default function App() {
                       </button>
                     );
                   })}
-                </div>
-              </div>
-
-              {/* Cargo Handling & Industrial Clusters Matrix */}
-              <div className="bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-8 shadow-sm">
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
-                  <div>
-                    <span className="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">
-                      Cargo Handling Standards &amp; Industrial Corridors
-                    </span>
-                    <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-1">
-                      Recommended Fleet &amp; Safety Protocol by Industry
-                    </h2>
-                  </div>
-                  <button
-                    type="button"
-                    onClick={() => navigateTo('contact', 'quote-form-card', null, true)}
-                    className="inline-flex items-center gap-2 bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold px-4 py-2.5 rounded-lg transition-all"
-                  >
-                    <span>Book Industry Fleet</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </button>
-                </div>
-
-                <div className="grid md:grid-cols-3 gap-5 text-xs">
-                  <div className="p-5 rounded-xl bg-slate-50 dark:bg-black border border-slate-200 dark:border-slate-800 space-y-2">
-                    <span className="font-extrabold text-sky-600 dark:text-sky-400 uppercase tracking-wider">
-                      Pharma &amp; Formulations
-                    </span>
-                    <p className="text-sm font-bold text-slate-900 dark:text-white">
-                      14ft – 32ft Closed Containers (0–25T)
-                    </p>
-                    <p className="text-slate-600 dark:text-slate-400 leading-relaxed">
-                      Sanitized dry-box containers with tamper-evident door seals, zero-moisture
-                      check, and direct C&amp;F depot delivery from Baddi, Ahmedabad, Hyderabad,
-                      Haridwar &amp; Sikkim.
-                    </p>
-                  </div>
-                  <div className="p-5 rounded-xl bg-slate-50 dark:bg-black border border-slate-200 dark:border-slate-800 space-y-2">
-                    <span className="font-extrabold text-sky-600 dark:text-sky-400 uppercase tracking-wider">
-                      Factory Raw &amp; Finished Goods
-                    </span>
-                    <p className="text-sm font-bold text-slate-900 dark:text-white">
-                      17ft – 32ft SXL/MXL &amp; Taurus (7–40T)
-                    </p>
-                    <p className="text-slate-600 dark:text-slate-400 leading-relaxed">
-                      Palletized, drummed, or crated industrial goods moved with heavy-duty
-                      tarpaulins, corner protectors, and scheduled factory gate-in across MIDC,
-                      GIDC, and SIPCOT estates.
-                    </p>
-                  </div>
-                  <div className="p-5 rounded-xl bg-slate-50 dark:bg-black border border-slate-200 dark:border-slate-800 space-y-2">
-                    <span className="font-extrabold text-purple-600 dark:text-purple-400 uppercase tracking-wider">
-                      Heavy Machinery &amp; Steel
-                    </span>
-                    <p className="text-sm font-bold text-slate-900 dark:text-white">
-                      40ft – 48ft Flatbed &amp; Low-Bed (25–70T)
-                    </p>
-                    <p className="text-slate-600 dark:text-slate-400 leading-relaxed">
-                      Crane-accessible open trailers with steel-chain lashing, wooden chocks, and
-                      interstate ODC route clearance up to 70 tons across all 28 states.
-                    </p>
-                  </div>
                 </div>
               </div>
             </div>
