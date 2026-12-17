@@ -1,4 +1,5 @@
 import React from 'react';
+import heroCustomBg from '../assets/images/hero_highway_custom.jpg';
 import {
   Truck,
   ArrowRight,
@@ -163,21 +164,25 @@ export default function HomePage({
       {/* 1. Full-Width Right-Aligned Highway Truck Hero Banner */}
       <div className="relative w-full min-h-[420px] sm:min-h-[480px] lg:min-h-[530px] flex items-center overflow-hidden bg-[#0B1120]">
         <FleetPhoto
-          sources={images.heroHighway}
+          sources={{
+            primary: heroCustomBg,
+            secondary: images.heroHighway.secondary,
+            fallback: images.heroHighway.fallback,
+          }}
           alt="Sankalp Freightways Commercial Cargo Fleet on Indian Highway"
-          className="absolute inset-0 w-full h-full object-cover object-center lg:object-[25%_50%]"
+          className="absolute inset-0 w-full h-full object-cover object-center lg:object-[15%_50%]"
           eager
         />
-        <div className="absolute inset-0 bg-[#07111F]/70 lg:bg-gradient-to-l lg:from-[#07111F]/85 lg:via-[#07111F]/40 lg:to-transparent" />
+        <div className="absolute inset-0 bg-[#07111F]/65 lg:bg-gradient-to-l lg:from-[#07111F]/80 lg:via-[#07111F]/25 lg:to-transparent" />
 
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-          <div className="max-w-2xl lg:ml-auto text-center lg:text-right flex flex-col items-center lg:items-end">
+        <div className="relative z-10 w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-12 sm:py-16">
+          <div className="max-w-2xl lg:max-w-xl lg:ml-auto text-center lg:text-right flex flex-col items-center lg:items-end">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#091526]/70 backdrop-blur-sm border border-white/25 text-[11px] sm:text-xs font-bold uppercase tracking-wider text-white mb-6">
               <span className="w-2 h-2 rounded-full bg-sky-400 animate-pulse" />
               <span>8 Years Expertise • 1,400+ Clients • All 28 States &amp; All Districts</span>
             </div>
 
-            <h1 className="text-3xl sm:text-5xl lg:text-[3.4rem] font-extrabold text-white leading-[1.12] tracking-tight drop-shadow-[0_3px_16px_rgba(0,0,0,0.65)]">
+            <h1 className="text-3xl sm:text-4xl lg:text-[2.9rem] font-extrabold text-white leading-[1.12] tracking-tight drop-shadow-[0_3px_16px_rgba(0,0,0,0.65)]">
               Reliable Road Logistics &amp; Dedicated Fleet Solutions Across All India
             </h1>
 
