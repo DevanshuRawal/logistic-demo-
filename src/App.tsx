@@ -59,6 +59,39 @@ const PAGE_LABELS: Record<PageId, string> = {
   contact: 'Contact Us',
 };
 
+const PAGE_SEO: Record<PageId, { title: string; description: string }> = {
+  home: {
+    title: 'Sankalp Freightways — Pan-India Road Logistics & Dedicated Fleet Solutions',
+    description:
+      'On Time with Safety. 100+ companies trust Sankalp Freightways for 6ft–48ft road transport (0–70 tons) across all 28 states & 780+ districts in India.',
+  },
+  about: {
+    title: 'About Us — 8+ Years Road Logistics Expertise | Sankalp Freightways',
+    description:
+      'Trusted by 1,400+ manufacturing and pharmaceutical clients across India with 8+ years of compliant Pan-India road logistics expertise.',
+  },
+  fleet: {
+    title: 'Our Fleet (6ft–48ft | 0–70 Tons) | Sankalp Freightways',
+    description:
+      'Explore our 6ft–14ft LCVs, 17ft–32ft sanitized closed containers, multi-axle open trucks, and 40ft–48ft heavy trailers up to 70 tons.',
+  },
+  industries: {
+    title: 'Industries We Serve — Pharma, Manufacturing & Industrial | Sankalp Freightways',
+    description:
+      'Specialized road logistics for Pharmaceuticals, Manufacturing, Heavy Engineering, Automotive, Chemicals, FMCG, Solar, Textiles, Metals & Agro sectors.',
+  },
+  network: {
+    title: 'Our Network — All 28 States & 780+ Districts | Sankalp Freightways',
+    description:
+      'Pan-India National Highway freight network connecting Bangalore, Mumbai, Pune, Ahmedabad, Delhi NCR, Baddi, Hyderabad, Chennai, Kolkata, and Guwahati.',
+  },
+  contact: {
+    title: 'Contact Us & Book a Fleet | Sankalp Freightways',
+    description:
+      'Book 6ft–48ft commercial trucks (0–70 tons) with our 24/7 Pan-India Dispatch Desk in Bangalore, Karnataka.',
+  },
+};
+
 const IMAGES = {
   heroHighway: {
     primary: '/src/assets/images/hero_freight_highway_1797397012720.jpg',
@@ -521,6 +554,17 @@ export default function App() {
     window.addEventListener('hashchange', syncFromHash);
     return () => window.removeEventListener('hashchange', syncFromHash);
   }, []);
+
+  // Dynamic SEO title & meta description per active view
+  useEffect(() => {
+    const seo = PAGE_SEO[currentActivePage];
+    if (!seo) return;
+    document.title = seo.title;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) {
+      metaDesc.setAttribute('content', seo.description);
+    }
+  }, [currentActivePage]);
 
   const scrollToElement = useCallback((elementId: string, pageForOffset: PageId) => {
     const el = document.getElementById(elementId);

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://logistic-demo-nu.vercel.app/sitemap.xml
