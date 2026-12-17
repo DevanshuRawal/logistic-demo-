@@ -1,5 +1,10 @@
 # Sankalp Freightways — Pan-India Road Logistics
 
+![TypeScript](https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/Framework-React_18-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Styling-Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Build-Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
 A multi-view React + TypeScript web application for **Sankalp Freightways**, showcasing Pan-India road freight services (6ft–48ft fleet, 0–70 tons capacity) across all 28 states and districts.
 
 ## Tech Stack
