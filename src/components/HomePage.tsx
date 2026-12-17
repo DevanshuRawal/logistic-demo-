@@ -225,7 +225,7 @@ export default function HomePage({
         />
         <div className="absolute inset-0 bg-[#07111F]/65 lg:bg-gradient-to-l lg:from-[#07111F]/80 lg:via-[#07111F]/25 lg:to-transparent" />
 
-        <div className="relative z-10 w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-12 sm:py-16">
+        <div className="relative z-10 w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-16 sm:py-24">
           <div className="max-w-2xl lg:max-w-xl lg:ml-auto text-center lg:text-right flex flex-col items-center lg:items-end">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#091526]/70 backdrop-blur-sm border border-white/25 text-[11px] sm:text-xs font-bold uppercase tracking-wider text-white mb-6">
               <span className="w-2 h-2 rounded-full bg-sky-400 animate-pulse" />
@@ -282,7 +282,7 @@ export default function HomePage({
 
       {/* 2. Interactive Quick Vehicle Length & Tonnage Selector Strip */}
       <div className="bg-white dark:bg-black border-b border-slate-200 dark:border-slate-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-4">
             <div>
               <span className="text-[11px] font-bold uppercase tracking-wider text-sky-600 dark:text-sky-400">
@@ -338,7 +338,7 @@ export default function HomePage({
 
       {/* 3. Enterprise KPI Strip */}
       <div className="bg-gradient-to-r from-[#16497A] via-[#1D5B96] to-[#0E3A66] dark:from-black dark:via-neutral-950 dark:to-black text-white border-b border-slate-200/20 dark:border-slate-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
           <div className="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-slate-800">
             {KPI_STATS.map((stat) => (
               <div key={stat.value} className="px-4 py-3 text-center">
@@ -353,7 +353,7 @@ export default function HomePage({
       </div>
 
       {/* 3B. Trusted by 100+ Manufacturing, Pharma & Industrial Companies */}
-      <div className="py-8 sm:py-10 bg-[#F8FAFC] dark:bg-black border-b border-slate-200 dark:border-slate-800 overflow-hidden">
+      <div className="py-12 sm:py-16 bg-[#F8FAFC] dark:bg-black border-b border-slate-200 dark:border-slate-800 overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
@@ -422,7 +422,7 @@ export default function HomePage({
       </div>
 
       {/* 4. Our Freight Services (3 Photo Cards + Learn More Buttons) */}
-      <div className="py-11 sm:py-14 bg-white dark:bg-black border-b border-slate-200 dark:border-slate-800">
+      <div className="py-16 sm:py-20 bg-white dark:bg-black border-b border-slate-200 dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-8 sm:mb-9">
             <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0B2C52] dark:text-white tracking-tight">
@@ -533,7 +533,7 @@ export default function HomePage({
       </div>
 
       {/* 5. Welcome to Sankalp Freightways (Gradient Split + 4 Unique Image Collage) */}
-      <div className="bg-gradient-to-br from-[#16497A] via-[#1D5B96] to-[#0E3A66] dark:from-black dark:via-neutral-950 dark:to-black text-white py-11 sm:py-14 border-b border-slate-200/20 dark:border-slate-800">
+      <div className="bg-gradient-to-br from-[#16497A] via-[#1D5B96] to-[#0E3A66] dark:from-black dark:via-neutral-950 dark:to-black text-white py-16 sm:py-20 border-b border-slate-200/20 dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-6 grid grid-cols-2 gap-3.5 sm:gap-4">
@@ -612,7 +612,7 @@ export default function HomePage({
       </div>
 
       {/* 6. 6-Card Corporate Feature Icon Grid */}
-      <div className="py-11 sm:py-14 bg-[#F8FAFC] dark:bg-black border-b border-slate-200 dark:border-slate-800">
+      <div className="py-16 sm:py-20 bg-[#F8FAFC] dark:bg-black border-b border-slate-200 dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-9">
             <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0B2C52] dark:text-white tracking-tight">
@@ -643,7 +643,7 @@ export default function HomePage({
       </div>
 
       {/* 7. Industries / Services Dual Wing Cards */}
-      <div className="py-11 sm:py-14 bg-white dark:bg-black border-b border-slate-200 dark:border-slate-800">
+      <div className="py-16 sm:py-20 bg-white dark:bg-black border-b border-slate-200 dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-9">
             <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0B2C52] dark:text-white tracking-tight">
@@ -789,7 +789,7 @@ export default function HomePage({
       </div>
 
       {/* 8. Our Mission Split Section + 4 Distinct Photo Collage */}
-      <div className="py-11 sm:py-14 bg-[#F4F6F9] dark:bg-black border-b border-slate-200 dark:border-slate-800">
+      <div className="py-16 sm:py-20 bg-[#F4F6F9] dark:bg-black border-b border-slate-200 dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-6 space-y-4">
@@ -851,7 +851,7 @@ export default function HomePage({
       </div>
 
       {/* 9. Interactive Service Pillars Matrix */}
-      <div className="py-10 sm:py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
           <div>
             <span className="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">
@@ -1149,7 +1149,7 @@ export default function HomePage({
       </div>
 
       {/* 10. Enterprise Dispatch Standards */}
-      <div className="py-11 sm:py-14 bg-[#F8FAFC] dark:bg-black border-t border-slate-200 dark:border-slate-800">
+      <div className="py-16 sm:py-20 bg-[#F8FAFC] dark:bg-black border-t border-slate-200 dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-9">
             <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/25 text-[11px] font-extrabold uppercase tracking-widest text-[#1D5B96] dark:text-sky-400">
@@ -1217,7 +1217,7 @@ export default function HomePage({
       </div>
 
       {/* 11. Pan-India National Highway Network Map */}
-      <div className="py-11 sm:py-14 bg-white dark:bg-black border-t border-slate-200 dark:border-slate-800">
+      <div className="py-16 sm:py-20 bg-white dark:bg-black border-t border-slate-200 dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-6 bg-[#F8FAFC] dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-6 shadow-sm">

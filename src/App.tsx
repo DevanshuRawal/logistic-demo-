@@ -863,7 +863,7 @@ export default function App() {
               />
               <div className="absolute inset-0 bg-[#07111F]/75 lg:bg-gradient-to-r lg:from-[#07111F]/90 lg:via-[#07111F]/60 lg:to-[#07111F]/25" />
 
-              <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+              <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
                 <div className="max-w-3xl mr-auto text-left">
                   <div className="inline-flex items-center gap-2 text-xs text-slate-300 mb-4 bg-white/10 backdrop-blur-sm px-3 py-1 rounded-full border border-white/15">
                     <button
@@ -894,7 +894,7 @@ export default function App() {
               </div>
             </div>
 
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
               <div className="grid lg:grid-cols-12 gap-10 items-center mb-10">
                 <div className="lg:col-span-6 space-y-5">
                   <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white leading-tight">
@@ -1104,7 +1104,7 @@ export default function App() {
               />
               <div className="absolute inset-0 bg-[#07111F]/70 lg:bg-gradient-to-l lg:from-[#07111F]/90 lg:via-[#07111F]/55 lg:to-transparent" />
 
-              <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+              <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
                 <div className="max-w-3xl ml-auto text-right flex flex-col items-end">
                   <div className="inline-flex items-center gap-2 text-xs text-slate-300 mb-4 bg-white/10 backdrop-blur-sm px-3 py-1 rounded-full border border-white/15">
                     <button
@@ -1147,7 +1147,7 @@ export default function App() {
               </div>
             </div>
 
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
               {/* Detailed 4-Category Fleet Grid */}
               <div className="grid md:grid-cols-2 gap-8 mb-10">
                 {/* Fleet Card 1: 6ft - 14ft */}
@@ -1416,7 +1416,7 @@ export default function App() {
               />
               <div className="absolute inset-0 bg-[#07111F]/70 lg:bg-gradient-to-l lg:from-[#07111F]/90 lg:via-[#07111F]/60 lg:to-transparent" />
 
-              <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+              <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
                 <div className="max-w-3xl ml-auto text-right flex flex-col items-end">
                   <div className="inline-flex items-center gap-2 text-xs text-slate-300 mb-4 bg-white/10 backdrop-blur-sm px-3 py-1 rounded-full border border-white/15">
                     <button
@@ -1458,7 +1458,7 @@ export default function App() {
               </div>
             </div>
 
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
               {/* Core 2 Specialties: Pharmaceuticals & Manufacturing with Dedicated Visual Showcases */}
               <div className="grid lg:grid-cols-2 gap-8 mb-10">
                 {/* Core Specialty #1: Pharmaceuticals & Healthcare */}
@@ -1866,7 +1866,7 @@ export default function App() {
               />
               <div className="absolute inset-0 bg-gradient-to-b from-[#07111F]/80 via-[#07111F]/70 to-[#07111F]/90" />
 
-              <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 text-center">
+              <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 text-center">
                 <div className="inline-flex items-center gap-2 text-xs text-slate-300 mb-4 bg-white/10 backdrop-blur-sm px-3.5 py-1 rounded-full border border-white/15">
                   <button
                     type="button"
@@ -1895,7 +1895,7 @@ export default function App() {
               </div>
             </div>
 
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
               <div className="grid lg:grid-cols-12 gap-8 items-start">
                 <div className="lg:col-span-7 bg-white dark:bg-[#11192E] border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-7 shadow-sm">
                   <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
@@ -2029,7 +2029,7 @@ export default function App() {
             </div>
 
             {/* 2. "We Want to Hear From You!" Intro Band */}
-            <div className="bg-[#F4F6F9] dark:bg-black border-b border-slate-200 dark:border-slate-800 py-10 sm:py-12 px-4 text-center">
+            <div className="bg-[#F4F6F9] dark:bg-black border-b border-slate-200 dark:border-slate-800 py-14 sm:py-20 px-4 text-center">
               <div className="max-w-3xl mx-auto">
                 <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0B2C52] dark:text-white tracking-tight">
                   We Want to Hear <span className="text-[#1D5B96] dark:text-sky-400">From You!</span>
@@ -2043,7 +2043,7 @@ export default function App() {
             </div>
 
             {/* 3. Split Address, Dispatch Hours & Fleet Photo Showcase */}
-            <div className="bg-white dark:bg-black py-10 sm:py-12 border-b border-slate-200 dark:border-slate-800">
+            <div className="bg-white dark:bg-black py-14 sm:py-20 border-b border-slate-200 dark:border-slate-800">
               <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="grid md:grid-cols-12 gap-10 items-center">
                   {/* Left Column: Address, Mail, Phone & Dispatch Hours */}
@@ -2132,7 +2132,7 @@ export default function App() {
             {/* 4. Full-Width Gradient Contact Form Section */}
             <div
               id="quote-form-card"
-              className="bg-gradient-to-br from-[#16497A] via-[#1D5B96] to-[#0E3A66] dark:from-black dark:via-neutral-950 dark:to-black text-white py-11 sm:py-14"
+              className="bg-gradient-to-br from-[#16497A] via-[#1D5B96] to-[#0E3A66] dark:from-black dark:via-neutral-950 dark:to-black text-white py-16 sm:py-20"
             >
               <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="text-center mb-10">
