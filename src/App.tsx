@@ -930,8 +930,8 @@ export default function App() {
                       },
                       {
                         Icon: Briefcase,
-                        value: '1,400+',
-                        label: 'Existing Clients',
+                        value: '100+',
+                        label: 'Trusted Companies',
                         color: 'text-[#0B2C52] dark:text-white',
                       },
                       {

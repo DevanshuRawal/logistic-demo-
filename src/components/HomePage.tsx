@@ -71,7 +71,7 @@ const FLEET_PRESETS = [
 ];
 
 const KPI_STATS = [
-  { value: '1,400+', label: 'Existing Manufacturing & Pharma Clients', color: 'text-sky-400' },
+  { value: '100+ Companies', label: 'Trust on On-Time & Safe Shipments', color: 'text-sky-400' },
   { value: '8 Years', label: 'Of Road Logistics Expertise', color: 'text-white' },
   { value: '6ft – 48ft', label: 'Complete Vehicle Length Range', color: 'text-sky-400' },
   { value: '0 – 70 Tons', label: 'Load Capacity Across All States', color: 'text-sky-400' },
