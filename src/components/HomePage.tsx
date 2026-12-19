@@ -91,7 +91,7 @@ const CORPORATE_FEATURES = [
   {
     Icon: UserCheck,
     title: 'Experienced Team',
-    desc: 'With 8 years of dedicated road logistics expertise and 1,400+ active manufacturing and pharmaceutical clients, our dispatch supervisors and KYC highway drivers deliver safely nationwide.',
+    desc: 'With 8 years of dedicated road logistics expertise and 100+ manufacturing and pharmaceutical companies, our dispatch supervisors and KYC highway drivers deliver safely nationwide.',
   },
   {
     Icon: Factory,
@@ -229,7 +229,7 @@ export default function HomePage({
           <div className="max-w-2xl lg:max-w-xl lg:ml-auto text-center lg:text-right flex flex-col items-center lg:items-end">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#091526]/70 backdrop-blur-sm border border-white/25 text-[11px] sm:text-xs font-bold uppercase tracking-wider text-white mb-6">
               <span className="w-2 h-2 rounded-full bg-sky-400 animate-pulse" />
-              <span>8 Years Expertise • 1,400+ Clients • All 28 States &amp; All Districts</span>
+              <span>8 Years Expertise • 100+ Companies • All 28 States &amp; All Districts</span>
             </div>
 
             <h1 className="text-3xl sm:text-4xl lg:text-[2.9rem] font-extrabold text-white leading-[1.12] tracking-tight drop-shadow-[0_3px_16px_rgba(0,0,0,0.65)]">
@@ -579,7 +579,7 @@ export default function HomePage({
               </p>
               <p className="text-sm sm:text-base text-slate-200 leading-relaxed">
                 Headquartered in <strong className="text-white">Bangalore, Karnataka</strong> and
-                trusted by <strong className="text-white">1,400+ existing clients</strong>, we
+                trusted by <strong className="text-white">100+ trusted companies</strong>, we
                 operate scheduled factory gate-in and point-to-point highway dispatches so you always
                 know when your consignment is loaded and delivered.
               </p>
@@ -800,7 +800,7 @@ export default function HomePage({
                 Our mission is to provide the most dependable road logistics experience across India.
                 By having the right fleet lineup (6ft to 48ft, 0 to 70 tons), experienced dispatch
                 people, and strict safety processes in place, we deliver a freight service trusted
-                by over 1,400+ manufacturing and pharmaceutical clients. We offer a comprehensive
+                by over 100+ manufacturing and pharmaceutical companies. We offer a comprehensive
                 range of commercial trucks and direct interstate solutions to meet every plant and
                 warehouse schedule—anywhere, anytime across all 28 states &amp; districts.
               </p>
@@ -1156,7 +1156,7 @@ export default function HomePage({
               Enterprise Dispatch Standards
             </span>
             <h2 className="text-2xl sm:text-4xl font-extrabold text-[#0B2C52] dark:text-white mt-3">
-              Why 1,400+ Plants &amp; Pharma Companies{' '}
+              Why 100+ Companies &amp; Pharma Plants{' '}
               <span className="text-[#1D5B96] dark:text-sky-400">Rely on Our Fleet</span>
             </h2>
             <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 mt-3">

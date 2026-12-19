@@ -68,7 +68,7 @@ const PAGE_SEO: Record<PageId, { title: string; description: string }> = {
   about: {
     title: 'About Us — 8+ Years Road Logistics Expertise | Sankalp Freightways',
     description:
-      'Trusted by 1,400+ manufacturing and pharmaceutical clients across India with 8+ years of compliant Pan-India road logistics expertise.',
+      'Trusted by 100+ manufacturing and pharmaceutical companies across India with 8+ years of compliant Pan-India road logistics expertise.',
   },
   fleet: {
     title: 'Our Fleet (6ft–48ft | 0–70 Tons) | Sankalp Freightways',
@@ -886,7 +886,7 @@ export default function App() {
                   </h1>
 
                   <p className="text-sm sm:text-lg text-slate-200 max-w-2xl mt-4 leading-relaxed">
-                    Trusted by over <strong className="text-white">1,400+ existing clients</strong>{' '}
+                    Trusted by over <strong className="text-white">100+ trusted companies</strong>{' '}
                     across India, Sankalp Freightways provides reliable, compliant, and scalable
                     road transport for factories, pharmaceutical companies, and bulk supply chains.
                   </p>
@@ -905,7 +905,7 @@ export default function App() {
                     <strong className="text-slate-900 dark:text-white">8 years</strong>, Sankalp
                     Freightways has grown into a dedicated B2B road fleet partner for{' '}
                     <strong className="text-slate-900 dark:text-white">
-                      1,400+ manufacturing and pharmaceutical businesses
+                      100+ manufacturing and pharmaceutical companies
                     </strong>{' '}
                     across India.
                   </p>
@@ -981,7 +981,7 @@ export default function App() {
                       </div>
                       <div>
                         <h3 className="text-sm font-bold text-slate-900 dark:text-white">
-                          1,400+ Enterprise Clients
+                          100+ Enterprise Companies
                         </h3>
                         <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
                           Long-term dispatch relationships with pharma &amp; industrial shippers.
@@ -1005,7 +1005,7 @@ export default function App() {
                 </div>
               </div>
 
-              {/* 1,400+ Client Portfolio Breakdown */}
+              {/* 100+ Companies Portfolio Breakdown */}
               <div className="grid sm:grid-cols-3 gap-6 mb-10">
                 {[
                   {
@@ -1070,7 +1070,7 @@ export default function App() {
               <div className="bg-gradient-to-r from-[#16497A] via-[#1D5B96] to-[#0F294A] dark:from-black dark:via-neutral-950 dark:to-black border border-slate-700/50 dark:border-slate-800 rounded-2xl p-8 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6">
                 <div>
                   <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
-                    Join 1,400+ Businesses Moving Goods With Sankalp Freightways
+                    Join 100+ Companies Moving Goods With Sankalp Freightways
                   </h2>
                   <p className="text-slate-300 text-sm sm:text-base mt-1.5">
                     Connect with our dispatch desk to discuss your regular or project fleet
@@ -1431,7 +1431,7 @@ export default function App() {
                   </div>
 
                   <span className="block text-xs font-extrabold uppercase tracking-[0.2em] text-sky-400 mb-2">
-                    Sector Specialization • 1,400+ Active B2B Clients
+                    Sector Specialization • 100+ Active B2B Companies
                   </span>
 
                   <h1 className="text-3xl sm:text-5xl font-extrabold text-white leading-tight drop-shadow-md">
@@ -1439,7 +1439,7 @@ export default function App() {
                   </h1>
 
                   <p className="text-sm sm:text-lg text-slate-200 max-w-2xl mt-4 leading-relaxed">
-                    Serving <strong className="text-white">1,400+ clients</strong> with specialized
+                    Serving <strong className="text-white">100+ companies</strong> with specialized
                     road logistics tailored to strict factory production schedules and
                     pharmaceutical handling standards across all 28 states &amp; districts.
                   </p>
@@ -2454,7 +2454,7 @@ export default function App() {
                     className="flex items-center gap-2 text-left hover:text-sky-400 transition-colors cursor-pointer"
                   >
                     <Briefcase className="w-3.5 h-3.5 text-sky-400 shrink-0" />
-                    <span>1,400+ Active B2B Clients</span>
+                    <span>100+ Active B2B Companies</span>
                   </button>
                 </li>
                 <li>
@@ -2518,6 +2518,17 @@ export default function App() {
 
           <div className="mt-10 pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
             <p>© {new Date().getFullYear()} Sankalp Freightways. All Rights Reserved.</p>
+            <p className="text-slate-400">
+              Developed by{' '}
+              <a
+                href="https://evennow.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-bold text-sky-400 hover:text-sky-300 hover:underline transition-colors"
+              >
+                Even Now
+              </a>
+            </p>
             <div className="flex items-center gap-4">
               <button
                 type="button"
